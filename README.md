@@ -38,6 +38,6 @@ See the [skill source](skills/probestep/SKILL.md) for the workflow, the [evaluat
 
 ## Credits and license
 
-Created and maintained by [Jared Chu](https://github.com/jaredchu), with development and evaluation contributions from [OpenAI Codex](https://github.com/codex) and Anthropic Claude. See the [commit attribution policy](AGENTS.md#commit-attribution).
+Created and maintained by [Jared Chu](https://github.com/jaredchu), with development and evaluation contributions from [OpenAI Codex](https://github.com/codex) and Anthropic Claude.
 
 Licensed under the [MIT License](LICENSE).
