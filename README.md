@@ -12,6 +12,18 @@ For example, before building a CMS integration, check whether its API supports t
 
 The earlier Codex pilot tied the baseline on all six cases across three model configurations. Later fixture tests exercised completion evidence, handoffs, and the pause after three discretionary probes. Field benefit on new tasks remains unmeasured. [Evaluation methods and results](docs/evaluation.md)
 
+## Install with the Skills CLI
+
+[Browse ProbeStep on skills.sh](https://www.skills.sh/jaredchu/probestep/probestep).
+With Node.js 22.20+ and Git, run this from the project where you want to use it.
+Keep the agent names for the clients you use.
+
+```sh
+npx skills add jaredchu/probestep --skill probestep --agent codex claude-code
+```
+
+Start a fresh session and invoke `$probestep` in Codex or `/probestep` in Claude Code.
+
 ## Try it in Codex
 
 From the repository root, link the skill into your user skills directory:
