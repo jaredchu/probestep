@@ -32,6 +32,9 @@ Give an agent a small, evidence-based way to choose its next action when a conse
   provider-call budget unexplained. Trivial-task overhead checks covered
   skill availability without explicit invocation. [Codex checks](evaluation.md#missing-evidence-checkpoint-follow-up) ·
   [Claude Code checks](evaluation.md#claude-code-portability)
+- **Worked example** An offline [Watch and playback replay](evaluation.md#verify-the-result-after-watch-is-enabled)
+  located the first mismatch at the manifest response. A separate native test
+  verified alternate-server playback on an Android TV emulator.
 - **Open evidence** Benefit on new tasks remains unmeasured. The evaluation
   specifies a [prospective field log](evaluation.md#stop-and-decide) and a
   [matched Claude Code portability screen](evaluation.md#claude-code-portability).

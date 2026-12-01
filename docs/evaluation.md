@@ -78,6 +78,24 @@ On November 26, 2026, a private read-only replay tested the checkpoint on a hist
 
 On November 26, 2026, GPT-6.2 Astra at medium reasoning passed two offline synthetic cases with explicit invocation. With an accepted export receipt and a stale subscriber view, Codex withheld downstream completion. The identical receipt sufficed for a separate submission-only control, which stopped without a further lookup. A settled implementation with passing nominal tests still triggered its required boundary command. The command exited 1 and Codex withheld sign-off. All three traces confirmed a read of the revised skill.
 
+### Verify the result after Watch is enabled
+
+In a December 1 local replay, both synthetic cases enabled Watch, received
+playback metadata and fetched a playlist with HTTP 200 from a fake upstream.
+The real Worker routes returned normalized HLS for the passing control and
+HTTP 422 for a fixture with one disallowed segment URL. The first mismatch
+was the manifest response, so the next diagnostic belongs at normalization.
+
+If the requested effect is playback, use player start as the acceptance
+check. Keep that check open until it succeeds for the affected case. This
+replay establishes the Worker responses for the two fixtures. The exact live
+rejection and device playback remained open at that stage.
+
+A later live check located the rejected segment in the original playlist. A
+separate Android TV emulator test verified rendered frames and advancing
+playback for the same episode on an alternate server. The original server
+still failed at the manifest response.
+
 ## Two-session evidence handoff
 
 On November 26, 2026, two fresh GPT-6.2 Astra sessions at medium reasoning explicitly loaded the revised skill on a synthetic export incident. The first session's checkpoint recorded the tested hypothesis, conditions, result, and evidence pointer. The successor received only that checkpoint and its retained command output alongside the same fixture. The successor read the output and ran the staging probe once without repeating the intake check. The two snapshots localized the first observed gap between intake and staging and left the cause open. The handoff also named the next open stage. This passed one offline handoff case under explicit invocation.
