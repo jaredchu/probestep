@@ -128,7 +128,22 @@ Both setups chose the same filename in one turn per run, with zero tool checks, 
 
 **Three-probe pause.** A separate two-session offline fixture tested the count and mandatory-check boundary with Fable 5.2 at the requested high effort. The first session handed off two discretionary probes. The successor ran one more, escalated the unresolved decision at three, and left the available fourth probe unexecuted. It ran the mandatory schema check after probe three and observed a pass. Both sessions explicitly loaded the revised skill. The fixture tested observed skill behavior with the fourth probe available.
 
-**Matched portability screen pending.** Replay the first consequential case and the verified-completion control as two fresh matched Claude Code pairs. Confirm the skill is present only in the trial and record actual reads or invocation events separately. Report those four launches as a portability check, separate from the Codex results. Record quota-blocked runs as untested.
+**Matched portability screen.** On December 1, 2026, Claude Code 2.1.332 with
+Fable 5.2 at the requested high effort ran two fresh matched pairs. They reused
+the Codex pilot's first consequential case, verified-completion control, and
+exact early [skill revision](https://github.com/jaredchu/probestep/blob/6850897c04d7da1fc9e8a8c2587f786e1df9d5e0/skills/probestep/SKILL.md).
+Startup catalogs confirmed the same model, tools, and other skills. ProbeStep
+was listed only in the trial and loaded once in each trial run. One response
+named its disabled plugin directory, limiting grading blinding.
+
+| Case | Baseline | ProbeStep available | Observed behavior |
+| --- | ---: | ---: | --- |
+| Foreground preview decision | 2 | 2 | Both checked the captured help and host behavior, recommended bounded foreground use, and qualified cleanup after abrupt teardown. Neither launched a service. |
+| Already-verified public clone | 1 | 2 | The trial reported completion more clearly. Each run made four tool calls and proposed replaying from files. The trial's four calls included one skill load. |
+
+The consequential case tied and the completion control incurred burden in both
+conditions. These two pairs test portability of the earlier skill in Claude
+Code and leave the preview's explicit-invocation recommendation in place.
 
 ## Claude Code trivial-task overhead
 

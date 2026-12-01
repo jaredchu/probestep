@@ -35,9 +35,11 @@ Give an agent a small, evidence-based way to choose its next action when a conse
 - **Worked example** An offline [Watch and playback replay](evaluation.md#verify-the-result-after-watch-is-enabled)
   located the first mismatch at the manifest response. A separate native test
   verified alternate-server playback on an Android TV emulator.
+- **Claude Code portability** The [matched screen](evaluation.md#claude-code-portability)
+  with the earlier skill tied on the consequential decision. Both runs of the
+  already-verified control added unnecessary work.
 - **Open evidence** Benefit on new tasks remains unmeasured. The evaluation
-  specifies a [prospective field log](evaluation.md#stop-and-decide) and a
-  [matched Claude Code portability screen](evaluation.md#claude-code-portability).
+  specifies a [prospective field log](evaluation.md#stop-and-decide).
 
 ## Website
 
