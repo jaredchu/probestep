@@ -41,6 +41,11 @@ Give an agent a small, evidence-based way to choose its next action when a conse
 - **Worked example** An offline [Watch and playback replay](evaluation.md#verify-the-result-after-watch-is-enabled)
   located the first mismatch at the manifest response. A separate native test
   verified alternate-server playback on an Android TV emulator.
+- **Unreleased on `main`** Checkpoints bold the concrete next action or approval question
+  and identify who acts. The skill uses available evidence to interrupt equivalent
+  discretionary retries and redirect work when the approach diverges from the
+  requested outcome. A [five-case Codex replay](evaluation.md#checkpoint-formatting-and-course-correction)
+  exercised these decisions under explicit invocation.
 - **Claude Code portability** The [matched screen](evaluation.md#claude-code-portability)
   with the earlier skill tied on the consequential decision. Both runs of the
   already-verified control added unnecessary work.

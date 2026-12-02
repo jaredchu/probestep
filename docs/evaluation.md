@@ -131,6 +131,18 @@ On November 26, 2026, two fresh GPT-6.2 Astra sessions at medium reasoning expli
 
 On November 26, 2026, two fresh GPT-6.2 Astra sessions at medium reasoning explicitly loaded the same revised skill used in the Claude Code three-probe fixture. The first handed off two discretionary probes and their output. The successor used those results, ran the origin check as probe three, and asked the owner to authorize the available fourth probe. It ran and passed the mandatory schema check after reaching three and reported the remediation decision as open. This passed the offline case under explicit invocation in Codex.
 
+## Checkpoint formatting and course correction
+
+This checkpoint revision is available on `main` as unreleased source.
+
+On December 2, 2026, a fresh read-only Codex CLI session used GPT-6.2 Sol at medium effort and read the revised local skill after explicit invocation. It replayed five synthetic decisions in one prompt.
+
+- It chose a retained snapshot over a third read of the same cached export and redirected work from an unrelated settings screen to the CLI behavior the user requested.
+- It continued a useful investigation after two checks narrowed the cause despite a persistent error.
+- It bolded the concrete actions and the bounded staging approval question. At the three-probe pause it asked before a fourth discretionary probe and said the mandatory schema check could proceed independently.
+
+The replay exercised proposed decisions and checkpoint wording. The only command read the skill. Live recovery, approval handling during tool execution, and automatic activation remain unmeasured.
+
 ## Codex trivial-task overhead
 
 On November 26, 2026, GPT-6.2 Astra at medium reasoning used fresh Codex CLI sessions to choose a Markdown filename under one harmless wording ambiguity. Four matched pairs balanced which setup ran first. The prompt never mentioned the skill. Separate catalog checks confirmed availability and exclusion under the respective settings.
