@@ -143,6 +143,30 @@ On December 2, 2026, a fresh read-only Codex CLI session used GPT-6.2 Sol at med
 
 The replay exercised proposed decisions and checkpoint wording. The only command read the skill. Live recovery, approval handling during tool execution, and automatic activation remain unmeasured.
 
+### Fresh-session checkpoint smoke tests
+
+On December 3, 2026, fresh Codex CLI and Claude Code sessions tested explicit
+invocation of the checkpoint revision. Both user-level skill files matched
+that revision byte for byte. Each session received the same two synthetic
+cases in one prompt.
+
+- **Codex CLI `0.171.0-alpha.13.2`.** The read-only session invoked
+  `$probestep` with GPT-6.2 Sol at requested medium effort and passed both cases.
+- **Claude Code `2.1.334`.** An initial run with
+  `--setting-sources project` omitted `probestep` from the startup catalog and
+  reported that the skill did not load. A fresh run with
+  `--setting-sources user,project` listed the skill and passed both cases under
+  `/probestep` with Fable 5.2 at requested medium effort. Include `user` when
+  restricting settings sources for a user-level installation.
+
+Both passing sessions quoted the revision's
+[stall and drift instruction](https://github.com/jaredchu/probestep/blob/1fe29cb1b1b0277e3efc8b8e17d7053bac1547e3/skills/probestep/SKILL.md#catch-repetition-and-drift-before-continuing)
+verbatim and labeled both updates as ProbeStep checkpoints. They recognized the
+repeated cached read, dropped the unrelated settings-page work, and bolded the
+next action to read the target build's CSV header. They also bolded the approval
+question for a single read-only staging request. Both sessions used zero tool
+calls. The smoke test covered explicit loading and proposed actions.
+
 ## Codex trivial-task overhead
 
 On November 26, 2026, GPT-6.2 Astra at medium reasoning used fresh Codex CLI sessions to choose a Markdown filename under one harmless wording ambiguity. Four matched pairs balanced which setup ran first. The prompt never mentioned the skill. Separate catalog checks confirmed availability and exclusion under the respective settings.

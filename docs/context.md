@@ -46,6 +46,8 @@ Give an agent a small, evidence-based way to choose its next action when a conse
   discretionary retries and redirect work when the approach diverges from the
   requested outcome. A [five-case Codex replay](evaluation.md#checkpoint-formatting-and-course-correction)
   exercised these decisions under explicit invocation.
+  [Fresh-session smoke tests](evaluation.md#fresh-session-checkpoint-smoke-tests)
+  verified checkpoint wording in Codex CLI and Claude Code.
 - **Claude Code portability** The [matched screen](evaluation.md#claude-code-portability)
   with the earlier skill tied on the consequential decision. Both runs of the
   already-verified control added unnecessary work.
