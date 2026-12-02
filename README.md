@@ -15,33 +15,57 @@ The earlier Codex pilot tied the baseline on all six cases across three model co
 ## Install with the Skills CLI
 
 [Browse ProbeStep on skills.sh](https://www.skills.sh/jaredchu/probestep/probestep).
-With Node.js 22.20+ and Git, run this from the project where you want to use it.
+With Node.js 22.20+ and Git, run this from the project where you want to use the
+[v0.1.0-preview.1 release](https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.1).
 Keep the agent names for the clients you use.
 
 ```sh
-npx skills add jaredchu/probestep --skill probestep --agent codex claude-code
+npx skills add jaredchu/probestep@v0.1.0-preview.1 --skill probestep --agent codex claude-code
 ```
 
 Start a fresh session and invoke `$probestep` in Codex or `/probestep` in Claude Code.
 
-## Try it in Codex
+## Clone the preview for manual installation
 
-From the repository root, link the skill into your user skills directory:
+Run this once in the directory where you want to keep the release checkout.
 
 ```sh
-mkdir -p "$HOME/.agents/skills"
-ln -s "$PWD/skills/probestep" "$HOME/.agents/skills/probestep"
+git clone --depth 1 --branch v0.1.0-preview.1 https://github.com/jaredchu/probestep.git probestep-preview
 ```
+
+## Try it in Codex
+
+Run this from the parent of the [release checkout](#clone-the-preview-for-manual-installation).
+
+```sh
+(
+  set -e
+  preview_skill=$(cd ./probestep-preview/skills/probestep && pwd -P)
+  codex_skills="$HOME/.agents/skills"
+  installed_skill="$codex_skills/probestep"
+  mkdir -p "$codex_skills"
+  if [ -L "$installed_skill" ] && [ "$(readlink "$installed_skill")" = "$preview_skill" ]; then
+    exit 0
+  fi
+  ln -s "$preview_skill" "$codex_skills/"
+)
+```
+
+Rerunning the command reuses the existing link to this checkout. If the install
+path is occupied by another copy, move that copy aside before installing the
+preview. Keep the release checkout in place while Codex uses the link.
 
 Start a fresh Codex session and invoke `$probestep`.
 
 ## Try it in Claude Code
 
-In the project where you want to use ProbeStep, copy the skill from your ProbeStep checkout. Replace `/path/to/probestep` with the checkout path.
+Run this from the project where you want to use ProbeStep. Replace
+`/path/to/probestep-preview` with the path to the
+[release checkout](#clone-the-preview-for-manual-installation).
 
 ```sh
 mkdir -p .claude/skills/probestep
-cp "/path/to/probestep/skills/probestep/SKILL.md" .claude/skills/probestep/SKILL.md
+cp "/path/to/probestep-preview/skills/probestep/SKILL.md" .claude/skills/probestep/SKILL.md
 ```
 
 Start a fresh Claude Code session and invoke `/probestep`.

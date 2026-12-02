@@ -21,9 +21,12 @@ Give an agent a small, evidence-based way to choose its next action when a conse
   The preview recommends explicit invocation in Codex and Claude Code. The
   [fresh-install smoke test](evaluation.md#claude-code-fresh-install-smoke-test)
   verified `/probestep` with the exact skill file tagged `v0.1.0-preview.1`.
-- **Skills CLI** [ProbeStep is listed on skills.sh](https://www.skills.sh/jaredchu/probestep/probestep).
-  A project-scoped installation for Codex and Claude Code matched the public
-  skill source byte for byte. [Installation](../README.md#install-with-the-skills-cli)
+- **Preview installation** The [install guide](../README.md#install-with-the-skills-cli)
+  pins the Skills CLI and manual routes to `v0.1.0-preview.1`. On December 3,
+  Skills CLI 1.10.0 recorded the tag and release commit in its lockfile.
+  Both project-local Skills CLI paths and both manual installs matched the
+  tagged skill byte for byte. The manual Codex rerun reused its link on macOS.
+  [skills.sh listing](https://www.skills.sh/jaredchu/probestep/probestep)
 - **Automatic-use pilot** The earlier skill tied the baseline on all six
   frozen cases in each of three Codex model and reasoning configurations.
   The protocol result supports retiring automatic use for this preview.
