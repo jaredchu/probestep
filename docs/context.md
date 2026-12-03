@@ -44,8 +44,11 @@ Give an agent a small, evidence-based way to choose its next action when a conse
 - **Claude Code portability** The [matched screen](evaluation.md#claude-code-portability)
   with the earlier skill tied on the consequential decision. Both runs of the
   already-verified control added unnecessary work.
-- **Open evidence** Benefit on new tasks remains unmeasured. The evaluation
-  specifies a [prospective field log](evaluation.md#stop-and-decide).
+- **Field trial** The [ten-task trial](evaluation.md#explicit-use-field-trial)
+  recorded explicit use of an unreleased draft in Codex. It documents cases
+  where checks changed a decision and cases where the plan held. The result
+  supports considering a scoped explicit-use Codex beta. Comparative benefit
+  and field portability remain open.
 
 ## Website
 

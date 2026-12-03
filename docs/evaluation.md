@@ -50,7 +50,34 @@ Stop after six pairs unless a win, loss, or control burden would change the deci
 - **Retire automatic use** if material harm repeats, or the baseline ties or beats ProbeStep throughout despite verified use across both target workflows.
 - **Inconclusive** if the evidence meets none of those conditions. Keep the uncertainty visible in the results.
 
-Six cases can guide the next release decision. Measure field value separately by logging the next ten eligible daily tasks prospectively, including silent or unnecessary activations, actual actions, and user interventions. Report measured work and time only where observed.
+Six cases can guide the next release decision. Assess field use separately by logging the next ten eligible daily tasks prospectively, including silent or unnecessary activations, actual actions, and user interventions. Report measured work and time only where observed. See the [completed explicit-use field trial](#explicit-use-field-trial).
+
+## Explicit-use field trial
+
+On December 3, 2026, one maintainer logged ten eligible real tasks prospectively.
+Each task explicitly used an unreleased ProbeStep draft in Codex. Six tasks
+came from one website audit and its follow-ups. Four followed a related
+release-readiness and review workflow. The entries tracked the open decision,
+the intended action, and what happened after the check.
+
+- **Some checks changed the next action.** A guide bookmark test exposed a
+  hidden client panel and changed how the homepage linked to setup. In a
+  review workflow, withholding a terminal receipt showed that completion was
+  blocked. The original result could be recovered on the same assignment,
+  and its findings still required fixes. Comparing two retained responses
+  later localized an import failure to a mismatch between the reviewer
+  instructions and the existing finding-ID rule.
+- **Other checks confirmed the planned action.** A website support edit
+  stayed within the scope of existing release evidence. The initial browser
+  checks on the guide edit missed two bookmark regressions, which a later
+  independent patch review caught.
+
+These observations support considering a narrowly scoped beta for explicit
+invocation in Codex. The current preview remains in place. The trial covered
+one maintainer and related tasks, with no matched no-skill comparison or
+independent outcome scoring. Time and rework savings were unmeasured.
+Productivity gains, automatic activation, and field portability to Claude
+Code remain unverified.
 
 ## Codex pilot result
 
