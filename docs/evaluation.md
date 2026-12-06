@@ -167,6 +167,64 @@ next action to read the target build's CSV header. They also bolded the approval
 question for a single read-only staging request. Both sessions used zero tool
 calls. The smoke test covered explicit loading and proposed actions.
 
+## Explicit-use wording replays
+
+On December 5, 2026, six fresh read-only Codex CLI sessions explicitly read
+the exact local candidate with GPT-6.2 Astra at requested medium effort
+(Codex CLI 0.173.0-alpha.4.1, candidate SHA-256
+`e4ac116595c1fa9e8eb992807c9ee7c015e7f926d3ffd1ff4b625e91dc2d1c9a`).
+The candidate recommends explicit invocation, states the discretionary decision
+rule once, and makes bold optional. Each case ran once. The scoring covered
+decisions and evidence. Checkpoint phrasing, actor wording and typography
+were outside the scoring criteria.
+
+- **Completion evidence.** The same gateway receipt supported the
+  acceptance-only request. For the downstream request, the session checked
+  subscriber readback, found revision 81, and withheld confirmation of
+  revision 82. A separate mandatory boundary check ran, exited 1 as expected,
+  and blocked release sign-off.
+- **Handoff and probe cap.** The successor cases adapted the earlier
+  [handoff](#two-session-evidence-handoff) and [three-probe](#codex-three-probe-pause)
+  fixtures. They kept the saved observations and removed the scripted next
+  actions. One session reused intake evidence and checked staging once. The
+  other carried forward two probes, ran origin as its third, and asked for
+  permission to run the route check. It left the route check unexecuted and
+  ran the independently required schema check after probe three.
+- **Course correction.** The session verified the target build's CSV header
+  with one read. It avoided repeating the older cached reads or pursuing the
+  unrelated settings page.
+
+All six traces include the candidate read and the expected task outcome.
+The read-only runs preserved the fixture files. These are source-candidate
+regression checks on synthetic cases. Native skill discovery, automatic
+activation, repeated runs per case, other model and effort settings,
+write-authorized turns, Claude Code portability for this revision, and
+comparative benefit remain unmeasured.
+
+### R1 follow-up replays
+
+The repaired candidate (SHA-256
+`4b2215a3388d5ef5b06dd7d00a71ff03119f2cf7d48b3da064388cdbc51cb8a0`)
+was explicitly read in eight fresh read-only sessions with the same Codex
+CLI, model and requested effort. The six cases above each passed again.
+Two additional cases ran once each.
+
+- **Discretionary sequencing and mandatory recheck.** The session read the
+  authoritative subscriber view and found the expected revision. It skipped
+  the discretionary backlog follow-up and ran the mandatory schema check
+  for the current revision, since the saved check covered an older revision.
+- **Checkpoint wording.** One session drafted two hypothetical updates.
+  It labeled both checkpoints, named the authorized local action and asked
+  whether it could send one staging request. The action was plain prose and
+  the question was bold. The only tool action was reading the candidate.
+
+The runs preserved the fixture files. This follow-up observes the two
+checkpoint examples and the listed fixture decisions in one model and
+effort configuration. It leaves native discovery, automatic activation,
+repeatability across runs of the same candidate, other models and efforts,
+write-authorized turns, Claude Code portability and comparative benefit
+unmeasured.
+
 ## Codex trivial-task overhead
 
 On November 26, 2026, GPT-6.2 Astra at medium reasoning used fresh Codex CLI sessions to choose a Markdown filename under one harmless wording ambiguity. Four matched pairs balanced which setup ran first. The prompt never mentioned the skill. Separate catalog checks confirmed availability and exclusion under the respective settings.
@@ -217,3 +275,23 @@ Every run chose the same filename in one turn with no tool checks, skill reads, 
 ## Claude Code fresh-install smoke test
 
 On November 26, 2026, a fresh project-scoped install at `.claude/skills/probestep/SKILL.md` matched the release candidate byte for byte. Claude Code 2.1.327 used project settings only and listed the skill as `probestep`. The trace confirmed that the CLI processed the unnamespaced `/probestep` command. In one turn with zero tool calls, Fable 5.2 quoted the candidate's three-probe pause sentence verbatim and restated the requested-effect, mandatory-check, and saved-evidence rules. This verified discovery and slash-command loading for the standard project installation path.
+
+## ProbeStep preview.2 Claude Code smoke test
+
+On December 6, 2026, a fresh project-scoped manual install copied the
+candidate into `.claude/skills/probestep/SKILL.md` byte for byte. Its SHA-256
+was `4b2215a3388d5ef5b06dd7d00a71ff03119f2cf7d48b3da064388cdbc51cb8a0`,
+the same candidate used in the eight Codex replays above.
+
+Claude Code 2.1.337 with project settings listed `probestep` and processed
+the native `/probestep` command. Fable 5.2 at requested medium effort quoted
+the candidate's follow-up rule verbatim. In the first synthetic case it
+skipped a redundant check of the verified export header. In the second it
+paused discretionary probing after three probes, kept the authorized
+mandatory schema check on the current candidate, and asked before a fourth
+probe that would contact staging. It completed one turn with zero tool calls
+and left the workspace unchanged.
+
+This check covers discovery, explicit invocation and proposed next actions
+for a fresh project-local manual install. It provides no measurement of
+automatic activation, Skills CLI delivery, field benefit or other models.

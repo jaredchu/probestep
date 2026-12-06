@@ -16,11 +16,11 @@ The earlier Codex pilot tied the baseline on all six cases across three model co
 
 [Browse ProbeStep on skills.sh](https://www.skills.sh/jaredchu/probestep/probestep).
 With Node.js 22.20+ and Git, run this from the project where you want to use the
-[v0.1.0-preview.1 release](https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.1).
+[v0.1.0-preview.2 release](https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.2).
 Keep the agent names for the clients you use.
 
 ```sh
-npx skills add jaredchu/probestep@v0.1.0-preview.1 --skill probestep --agent codex claude-code
+npx skills add jaredchu/probestep@v0.1.0-preview.2 --skill probestep --agent codex claude-code
 ```
 
 Start a fresh session and invoke `$probestep` in Codex or `/probestep` in Claude Code.
@@ -30,7 +30,7 @@ Start a fresh session and invoke `$probestep` in Codex or `/probestep` in Claude
 Run this once in the directory where you want to keep the release checkout.
 
 ```sh
-git clone --depth 1 --branch v0.1.0-preview.1 https://github.com/jaredchu/probestep.git probestep-preview
+git clone --depth 1 --branch v0.1.0-preview.2 https://github.com/jaredchu/probestep.git probestep-preview
 ```
 
 ## Try it in Codex

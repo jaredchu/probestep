@@ -1,6 +1,6 @@
 ---
 name: probestep
-description: Resolve a consequential uncertainty before committing to a direction or after work stalls. Use when a decision hinges on a testable assumption, attempts repeat without new evidence, the current approach is drifting from the requested outcome, or an acceptance check contradicts earlier results. Skip routine work, settled decisions, and verified outcomes.
+description: Recommended for explicit user invocation when a consequential uncertainty could change the next action. Examples include a testable assumption, retries without new evidence, drift from the requested outcome, and an acceptance check that contradicts earlier results. Skip routine work, settled decisions, and verified outcomes.
 license: MIT
 ---
 
@@ -8,7 +8,7 @@ license: MIT
 
 ## Decide whether to check
 
-Name the decision within the current task and the uncertainty that could change it. Run a discretionary check only if a plausible result would change what you do. If the evidence already settles the decision, proceed within scope.
+Name the decision within the current task and the uncertainty that could change it. Before any discretionary check, identify a plausible result that would change the next action and how. Run the check only when you can identify such a result. If the evidence already settles the decision, proceed within scope.
 
 Claim completion only when evidence shows the effect the user requested. A receipt verifies the step it acknowledges. When evidence of the requested effect is missing, report what is confirmed and what remains pending or blocked.
 
@@ -31,9 +31,7 @@ Use the evidence already available if it settles how to proceed. If a material u
 
 When handing off, use the existing handoff to record each relevant tested hypothesis, its conditions, the observed result, and a retrievable evidence pointer. Treat inherited claims with inaccessible evidence as unverified.
 
-Reuse saved evidence when the tested conditions match. Rereading the original input to confirm the same finding counts as a recheck. For discretionary work, recheck only if you can name a plausible result that would change the decision.
-
-Before running a discretionary check, identify how its plausible outcomes would change the decision. Add a second discretionary check only if the first result leaves a material uncertainty open and a plausible result of the second would change the decision. Run authorized checks and act on the result within scope.
+Reuse saved evidence when the tested conditions match. Rereading the original input to confirm the same finding counts as a recheck. Apply the discretionary rule to discretionary rechecks. Before another discretionary check on the same decision, assess the prior result. Run a follow-up only if that result leaves a material uncertainty open and the next check satisfies the same rule. Run authorized checks and act on the result within scope.
 
 Count executed discretionary probes for the same decision, including retries and rechecks. Record the running count in the handoff and resume from it. If the decision is still open after three probes, pause discretionary probing. Report what remains uncertain and ask the user or responsible owner to decide whether to continue before running another probe. Continue authorized mandatory checks regardless of the count.
 
@@ -49,4 +47,4 @@ Mention a follow-up only if you can name which first result would leave the deci
 
 A discretionary check that settles the decision still gets a checkpoint. If the requested effect and required checks were already verified, give the result directly.
 
-When a checkpoint calls for a next action or a decision from the user, put the concrete action or question in Markdown bold and make clear who acts. For example, **I’ll compare the failing request with one passing request.** If sending a request to staging requires approval, ask **May I send one request to staging to verify the redirect?** Continue authorized work in the same turn. Ask only when the workflow or existing authorization requires a decision. Keep the evidence and rationale in ordinary prose.
+When a checkpoint calls for a next action or a decision from the user, state the concrete action or question and who acts. For example, state an authorized action as “I’ll compare the failing request with one passing request.” If staging access requires approval, ask “May I send one read-only staging request to verify the redirect?” Use bold when it helps the reader spot the action or question. Continue authorized work in the same turn. Ask only when the workflow or existing authorization requires a decision. Keep the evidence and rationale in ordinary prose.

@@ -48,6 +48,16 @@ Give an agent a small, evidence-based way to choose its next action when a conse
   exercised these decisions under explicit invocation.
   [Fresh-session smoke tests](evaluation.md#fresh-session-checkpoint-smoke-tests)
   verified checkpoint wording in Codex CLI and Claude Code.
+- **Unreleased in source** The skill recommends explicit user invocation,
+  keeps discretionary rechecks and follow-ups under one decision rule,
+  and illustrates the checkpoint's action and approval wording. Bold remains
+  optional. Eight read-only Codex cases passed on the revised source,
+  including follow-up sequencing and two proposed checkpoint updates.
+  [R1 follow-up replays](evaluation.md#r1-follow-up-replays)
+- **Preview.2 candidate** The exact skill passed a fresh project-scoped
+  install and native `/probestep` smoke test in Claude Code 2.1.337. The
+  [smoke record](evaluation.md#probestep-preview2-claude-code-smoke-test)
+  covers explicit invocation. Publication is pending.
 - **Claude Code portability** The [matched screen](evaluation.md#claude-code-portability)
   with the earlier skill tied on the consequential decision. Both runs of the
   already-verified control added unnecessary work.
@@ -60,6 +70,13 @@ Give an agent a small, evidence-based way to choose its next action when a conse
 ## Website
 
 The Cloudflare Pages project `probestep` uses `website/` as its static upload directory. The homepage, story, and experiments each declare their canonical URL on `https://probestep.com`. A host-specific response header excludes the Pages fallback hostname from indexing. Keep the XML sitemap in sync when adding public pages. The site links to the released skill and records the limits of each experiment alongside the results.
+
+The Experiments introduction distinguishes the earlier automatic-use pilot
+from the explicit-invocation safeguard fixtures. On 2026-12-06 the Pages
+deployment published commit `3006b60`. All 11 live resources matched the
+build, and Chrome showed the clarification at phone and desktop widths.
+[Live experiments](https://probestep.com/experiments/) ·
+[Pages deployment](https://18926b51.probestep.pages.dev/)
 
 Cloudflare uses a proxied CNAME and a zone redirect rule to send HTTP and HTTPS traffic from `www.probestep.com` directly to `https://probestep.com` with a permanent 301. The rule preserves paths and query strings.
 
