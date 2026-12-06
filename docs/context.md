@@ -78,6 +78,12 @@ build, and Chrome showed the clarification at phone and desktop widths.
 [Live experiments](https://probestep.com/experiments/) ·
 [Pages deployment](https://18926b51.probestep.pages.dev/)
 
+The Experiments page links to the current evaluation and labels the
+preview.1 evaluation as a snapshot. The current evaluation includes the
+December 1 Claude Code comparison and the December 3 explicit-use field trial.
+[Current evaluation](https://github.com/jaredchu/probestep/blob/main/docs/evaluation.md) ·
+[Preview.1 snapshot](https://github.com/jaredchu/probestep/blob/v0.1.0-preview.1/docs/evaluation.md)
+
 Cloudflare uses a proxied CNAME and a zone redirect rule to send HTTP and HTTPS traffic from `www.probestep.com` directly to `https://probestep.com` with a permanent 301. The rule preserves paths and query strings.
 
 ## Isolated checks
