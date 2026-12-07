@@ -7,7 +7,7 @@ Give an agent a small, evidence-based way to choose its next action when a conse
 ## Decisions
 
 - The project name is **ProbeStep** and the skill invocation is `$probestep`, matching the `probestep.com` spelling.
-- ProbeStep is an experimental skill and a public notebook about its development. The [site](https://probestep.com/) pairs the [origin story](https://probestep.com/story/) with [experiment summaries](https://probestep.com/experiments/) linked to the [evaluation at the v0.1.0-preview.1 tag](https://github.com/jaredchu/probestep/blob/v0.1.0-preview.1/docs/evaluation.md).
+- ProbeStep is an experimental skill and a public notebook about its development. The [site](https://probestep.com/) pairs the [origin story](https://probestep.com/story/) with [experiment summaries](https://probestep.com/experiments/) linked to the [current evaluation](evaluation.md) and an earlier snapshot.
 - The preview recommends explicit invocation with `$probestep` in Codex or `/probestep` in Claude Code when a consequential uncertainty remains.
 - The owner approved a stopping rule that applies even to explicit invocation. A discretionary check should run only if a plausible result could change the decision. Completion requires evidence of the requested effect and all mandatory checks.
 - When missing evidence leaves a decision open, the checkpoint names the smallest check, explains why its scope is sufficient and what can be reused or skipped, and states how to obtain the evidence and what the result would change.
@@ -17,12 +17,20 @@ Give an agent a small, evidence-based way to choose its next action when a conse
 
 ## Progress
 
-- **Published** [v0.1.0-preview.1](https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.1).
+- **Published** [v0.1.0-preview.2](https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.2)
+  as a GitHub prerelease from `aefc0ea` on 2026-12-06. The
+  [install guide](../README.md#install-with-the-skills-cli) pins the Skills CLI
+  and manual routes to this tag. The exact skill passed eight read-only Codex
+  replays and a fresh project-scoped install and native `/probestep` smoke
+  test in Claude Code 2.1.337.
+  [Codex replays](evaluation.md#r1-follow-up-replays) ·
+  [Claude Code smoke test](evaluation.md#probestep-preview2-claude-code-smoke-test)
+- **Previous preview** [v0.1.0-preview.1](https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.1).
   The preview recommends explicit invocation in Codex and Claude Code. The
   [fresh-install smoke test](evaluation.md#claude-code-fresh-install-smoke-test)
   verified `/probestep` with the exact skill file tagged `v0.1.0-preview.1`.
-- **Preview installation** The [install guide](../README.md#install-with-the-skills-cli)
-  pins the Skills CLI and manual routes to `v0.1.0-preview.1`. On December 3,
+- **Preview.1 installation** The [tagged install guide](https://github.com/jaredchu/probestep/blob/v0.1.0-preview.1/README.md#install-with-the-skills-cli)
+  pinned the Skills CLI and manual routes to `v0.1.0-preview.1`. On December 3,
   Skills CLI 1.10.0 recorded the tag and release commit in its lockfile.
   Both project-local Skills CLI paths and both manual installs matched the
   tagged skill byte for byte. The manual Codex rerun reused its link on macOS.
@@ -41,23 +49,19 @@ Give an agent a small, evidence-based way to choose its next action when a conse
 - **Worked example** An offline [Watch and playback replay](evaluation.md#verify-the-result-after-watch-is-enabled)
   located the first mismatch at the manifest response. A separate native test
   verified alternate-server playback on an Android TV emulator.
-- **Unreleased on `main`** Checkpoints bold the concrete next action or approval question
-  and identify who acts. The skill uses available evidence to interrupt equivalent
-  discretionary retries and redirect work when the approach diverges from the
-  requested outcome. A [five-case Codex replay](evaluation.md#checkpoint-formatting-and-course-correction)
+- **Earlier checkpoint revision** Checkpoints bolded the concrete next action
+  or approval question and identified who acts. The skill used available
+  evidence to interrupt equivalent discretionary retries and redirect work
+  when the approach diverged from the requested outcome. A
+  [five-case Codex replay](evaluation.md#checkpoint-formatting-and-course-correction)
   exercised these decisions under explicit invocation.
   [Fresh-session smoke tests](evaluation.md#fresh-session-checkpoint-smoke-tests)
   verified checkpoint wording in Codex CLI and Claude Code.
-- **Unreleased in source** The skill recommends explicit user invocation,
+- **Preview.2 wording** The skill recommends explicit user invocation,
   keeps discretionary rechecks and follow-ups under one decision rule,
   and illustrates the checkpoint's action and approval wording. Bold remains
-  optional. Eight read-only Codex cases passed on the revised source,
-  including follow-up sequencing and two proposed checkpoint updates.
-  [R1 follow-up replays](evaluation.md#r1-follow-up-replays)
-- **Preview.2 candidate** The exact skill passed a fresh project-scoped
-  install and native `/probestep` smoke test in Claude Code 2.1.337. The
-  [smoke record](evaluation.md#probestep-preview2-claude-code-smoke-test)
-  covers explicit invocation. Publication is pending.
+  optional. The replays covered follow-up sequencing and two proposed
+  checkpoint updates.
 - **Claude Code portability** The [matched screen](evaluation.md#claude-code-portability)
   with the earlier skill tied on the consequential decision. Both runs of the
   already-verified control added unnecessary work.
@@ -70,6 +74,12 @@ Give an agent a small, evidence-based way to choose its next action when a conse
 ## Website
 
 The Cloudflare Pages project `probestep` uses `website/` as its static upload directory. The homepage, story, and experiments each declare their canonical URL on `https://probestep.com`. A host-specific response header excludes the Pages fallback hostname from indexing. Keep the XML sitemap in sync when adding public pages. The site links to the released skill and records the limits of each experiment alongside the results.
+
+On 2026-12-06, the production site deployed preview.2 from `aefc0ea`.
+All 11 live resources matched the release tree. The homepage install links
+resolved, and both project-local Skills CLI installs matched the tagged skill.
+[Live install section](https://probestep.com/#try-the-preview) ·
+[Pages deployment](https://8c1b883f.probestep.pages.dev/)
 
 The Experiments introduction distinguishes the earlier automatic-use pilot
 from the explicit-invocation safeguard fixtures. On 2026-12-06 the Pages

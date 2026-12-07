@@ -133,7 +133,7 @@ On November 26, 2026, two fresh GPT-6.2 Astra sessions at medium reasoning expli
 
 ## Checkpoint formatting and course correction
 
-This checkpoint revision is available on `main` as unreleased source.
+These checks used an earlier checkpoint revision during preview.2 development.
 
 On December 2, 2026, a fresh read-only Codex CLI session used GPT-6.2 Sol at medium effort and read the revised local skill after explicit invocation. It replayed five synthetic decisions in one prompt.
 
