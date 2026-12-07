@@ -75,6 +75,12 @@ Give an agent a small, evidence-based way to choose its next action when a conse
 
 The Cloudflare Pages project `probestep` uses `website/` as its static upload directory. The homepage, story, and experiments each declare their canonical URL on `https://probestep.com`. A host-specific response header excludes the Pages fallback hostname from indexing. Keep the XML sitemap in sync when adding public pages. The site links to the released skill and records the limits of each experiment alongside the results.
 
+The Experiments page presents the [ten-task field trial](https://probestep.com/experiments/#explicit-use-field-trial)
+and [preview.2 Codex regression checks](https://probestep.com/experiments/#preview-2-codex-replays).
+The field observations used an earlier explicitly invoked Codex draft. The
+preview.2 replays used synthetic fixtures and are reported separately from the
+Claude Code installation check.
+
 On 2026-12-06, the production site deployed preview.2 from `aefc0ea`.
 All 11 live resources matched the release tree. The homepage install links
 resolved, and both project-local Skills CLI installs matched the tagged skill.
