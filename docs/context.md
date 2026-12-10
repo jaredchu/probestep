@@ -81,6 +81,14 @@ The field observations used an earlier explicitly invoked Codex draft. The
 preview.2 replays used synthetic fixtures and are reported separately from the
 Claude Code installation check.
 
+On 2026-12-10, the Experiments page published a
+[diagnostic inputs and verdicts note](https://probestep.com/experiments/#diagnostic-inputs-and-verdicts)
+from [`1ed751a`](https://github.com/jaredchu/probestep/commit/1ed751a1edcdb04c7bd04ca6399b1c9aa241ed9a).
+It reports one direct synthetic check of the verdict function. The
+operational comparison remains proposed. All 11 live public files matched
+the upload, and the deployed paragraph matched the approved copy.
+[Pages deployment](https://aae922ac.probestep.pages.dev/)
+
 On 2026-12-06, the production site deployed preview.2 from `aefc0ea`.
 All 11 live resources matched the release tree. The homepage install links
 resolved, and both project-local Skills CLI installs matched the tagged skill.
