@@ -1,6 +1,7 @@
 # Working on ProbeStep
 
-Start with the [project context](docs/context.md) and the [skill source](skills/probestep/SKILL.md).
+Start with the [project context](docs/context.md) and the [evaluation](docs/evaluation.md).
+The tagged previews preserve the historical skill.
 
 ## Design and development philosophy
 

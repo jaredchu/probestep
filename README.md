@@ -1,76 +1,38 @@
 # ProbeStep
 
-ProbeStep is an experimental, open-source debugging skill for Codex and Claude Code. It helps an agent choose the smallest check that could change the next action when a task stalls or a consequential assumption remains untested.
+ProbeStep is an [experiment notebook](https://probestep.com/) about the checks
+that change an engineering decision. The standalone skill was retired on
+December 12, 2026. The [story](https://probestep.com/story/) and
+[experiments](https://probestep.com/experiments/) describe what we tried, what
+the tests showed, and which questions stayed open.
 
-The [ProbeStep notebook](https://probestep.com/) tells [the story behind the skill](https://probestep.com/story/) and reports [the experiments and their limits](https://probestep.com/experiments/).
+> Run the smallest authorized check on the actual path that could change your
+> next action. Then act on the result.
 
 For example, before building a CMS integration, check whether its API supports the one draft operation the project depends on. When an acceptance test fails despite passing unit tests, compare their conditions and find where the behavior first differs.
 
 ![A quick CMS test says “Drafts unsupported.” A coding agent starts erasing its integration blueprint and says, “Good thing I wrote the plan in pencil.”](website/assets/quick-test-comic.jpg)
 
-**Preview.** Invoke ProbeStep explicitly when the next action depends on a consequential uncertainty. Automatic selection remains experimental.
+The earlier Codex pilot tied the baseline on all six cases across three model configurations. Later fixture tests exercised completion evidence, handoffs, and the pause after three discretionary probes. [Evaluation methods and results](docs/evaluation.md)
 
-The earlier Codex pilot tied the baseline on all six cases across three model configurations. Later fixture tests exercised completion evidence, handoffs, and the pause after three discretionary probes. Field benefit on new tasks remains unmeasured. [Evaluation methods and results](docs/evaluation.md)
+<a name="install-with-the-skills-cli"></a>
+<a name="clone-the-preview-for-manual-installation"></a>
+<a name="try-it-in-codex"></a>
+<a name="try-it-in-claude-code"></a>
 
-## Install with the Skills CLI
+## Historical previews
 
-[Browse ProbeStep on skills.sh](https://www.skills.sh/jaredchu/probestep/probestep).
-With Node.js 22.20+ and Git, run this from the project where you want to use the
-[v0.1.0-preview.2 release](https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.2).
-Keep the agent names for the clients you use.
+The [preview.1](https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.1)
+and [preview.2](https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.2)
+releases preserve the original experiment. The [tagged preview.2 README](https://github.com/jaredchu/probestep/blob/v0.1.0-preview.2/README.md)
+and [skill source](https://github.com/jaredchu/probestep/blob/v0.1.0-preview.2/skills/probestep/SKILL.md)
+document the historical setup.
 
-```sh
-npx skills add jaredchu/probestep@v0.1.0-preview.2 --skill probestep --agent codex claude-code
-```
-
-Start a fresh session and invoke `$probestep` in Codex or `/probestep` in Claude Code.
-
-## Clone the preview for manual installation
-
-Run this once in the directory where you want to keep the release checkout.
-
-```sh
-git clone --depth 1 --branch v0.1.0-preview.2 https://github.com/jaredchu/probestep.git probestep-preview
-```
-
-## Try it in Codex
-
-Run this from the parent of the [release checkout](#clone-the-preview-for-manual-installation).
-
-```sh
-(
-  set -e
-  preview_skill=$(cd ./probestep-preview/skills/probestep && pwd -P)
-  codex_skills="$HOME/.agents/skills"
-  installed_skill="$codex_skills/probestep"
-  mkdir -p "$codex_skills"
-  if [ -L "$installed_skill" ] && [ "$(readlink "$installed_skill")" = "$preview_skill" ]; then
-    exit 0
-  fi
-  ln -s "$preview_skill" "$codex_skills/"
-)
-```
-
-Rerunning the command reuses the existing link to this checkout. If the install
-path is occupied by another copy, move that copy aside before installing the
-preview. Keep the release checkout in place while Codex uses the link.
-
-Start a fresh Codex session and invoke `$probestep`.
-
-## Try it in Claude Code
-
-Run this from the project where you want to use ProbeStep. Replace
-`/path/to/probestep-preview` with the path to the
-[release checkout](#clone-the-preview-for-manual-installation).
-
-```sh
-mkdir -p .claude/skills/probestep
-cp "/path/to/probestep-preview/skills/probestep/SKILL.md" .claude/skills/probestep/SKILL.md
-```
-
-Start a fresh Claude Code session and invoke `/probestep`.
-
-See the [skill source](skills/probestep/SKILL.md) for the workflow, the [evaluation](docs/evaluation.md) for Codex and Claude Code test results, and the [project context](docs/context.md) for current status.
+If you installed the skill with the Skills CLI, use `npx skills remove probestep`
+in the same project or add `--global` for a global install. For a manual
+install, remove the ProbeStep-specific link or copied folder from the client’s
+skill directory. Start a fresh session and check that the skill no longer
+appears. [Skills CLI reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)
 
 ## Credits and license
 

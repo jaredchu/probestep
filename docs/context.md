@@ -2,13 +2,18 @@
 
 ## Purpose
 
-Give an agent a small, evidence-based way to choose its next action when a consequential decision is uncertain. The [skill source](../skills/probestep/SKILL.md) defines activation, the workflow, and when to stop. The [README](../README.md) covers installation and invocation in Codex and Claude Code.
+Maintain an experiment notebook about checks that change an engineering
+decision. The [README](../README.md) explains retirement and points to the
+historical previews. The [evaluation](evaluation.md) retains the methods,
+results, and limits of the skill experiments.
 
 ## Decisions
 
-- The project name is **ProbeStep** and the skill invocation is `$probestep`, matching the `probestep.com` spelling.
-- ProbeStep is an experimental skill and a public notebook about its development. The [site](https://probestep.com/) pairs the [origin story](https://probestep.com/story/) with [experiment summaries](https://probestep.com/experiments/) linked to the [current evaluation](evaluation.md) and an earlier snapshot.
-- The preview recommends explicit invocation with `$probestep` in Codex or `/probestep` in Claude Code when a consequential uncertainty remains.
+- The project name **ProbeStep** covers the experiment notebook at
+  `probestep.com`. The owner retired active skill distribution on December 12,
+  2026 and kept both preview tags as historical references.
+- ProbeStep began as an experimental skill. The public notebook preserves its development. The [site](https://probestep.com/) pairs the [origin story](https://probestep.com/story/) with [experiment summaries](https://probestep.com/experiments/) linked to the [current evaluation](evaluation.md) and an earlier snapshot.
+- The historical preview recommended explicit invocation with `$probestep` in Codex or `/probestep` in Claude Code when a consequential uncertainty remained.
 - The owner approved a stopping rule that applies even to explicit invocation. A discretionary check should run only if a plausible result could change the decision. Completion requires evidence of the requested effect and all mandatory checks.
 - When missing evidence leaves a decision open, the checkpoint names the smallest check, explains why its scope is sufficient and what can be reused or skipped, and states how to obtain the evidence and what the result would change.
 - For a repeated symptom, start with one representative instance when it can answer the question. Mention a follow-up only when the checkpoint can name the result that would leave the decision open and the follow-up finding that would change the next action.
@@ -17,9 +22,11 @@ Give an agent a small, evidence-based way to choose its next action when a conse
 
 ## Progress
 
-- **Published** [v0.1.0-preview.2](https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.2)
+- **Retired skill.** The default branch now maintains the notebook. The two
+  preview releases preserve the skill used in the experiments.
+- **Historical release** [v0.1.0-preview.2](https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.2)
   as a GitHub prerelease from `aefc0ea` on 2026-12-06. The
-  [install guide](../README.md#install-with-the-skills-cli) pins the Skills CLI
+  [tagged install guide](https://github.com/jaredchu/probestep/blob/v0.1.0-preview.2/README.md#install-with-the-skills-cli) pins the Skills CLI
   and manual routes to this tag. The exact skill passed eight read-only Codex
   replays and a fresh project-scoped install and native `/probestep` smoke
   test in Claude Code 2.1.337.
@@ -68,12 +75,12 @@ Give an agent a small, evidence-based way to choose its next action when a conse
 - **Field trial** The [ten-task trial](evaluation.md#explicit-use-field-trial)
   recorded explicit use of an unreleased draft in Codex. It documents cases
   where checks changed a decision and cases where the plan held. The result
-  supports considering a scoped explicit-use Codex beta. Comparative benefit
-  and field portability remain open.
+  informed the proposal for a scoped explicit-use Codex beta before retirement.
+  Comparative benefit and field portability remain unverified.
 
 ## Website
 
-The Cloudflare Pages project `probestep` uses `website/` as its static upload directory. The homepage, story, and experiments each declare their canonical URL on `https://probestep.com`. A host-specific response header excludes the Pages fallback hostname from indexing. Keep the XML sitemap in sync when adding public pages. The site links to the released skill and records the limits of each experiment alongside the results.
+The Cloudflare Pages project `probestep` uses `website/` as its static upload directory. The homepage, story, and experiments each declare their canonical URL on `https://probestep.com`. A host-specific response header excludes the Pages fallback hostname from indexing. Keep the XML sitemap in sync when adding public pages. The notebook links to the historical releases and records the limits of each experiment alongside the results.
 
 The Experiments page presents the [ten-task field trial](https://probestep.com/experiments/#explicit-use-field-trial)
 and [preview.2 Codex regression checks](https://probestep.com/experiments/#preview-2-codex-replays).
@@ -92,7 +99,7 @@ the upload, and the deployed paragraph matched the approved copy.
 On 2026-12-06, the production site deployed preview.2 from `aefc0ea`.
 All 11 live resources matched the release tree. The homepage install links
 resolved, and both project-local Skills CLI installs matched the tagged skill.
-[Live install section](https://probestep.com/#try-the-preview) ·
+[Historical install section](https://8c1b883f.probestep.pages.dev/#try-the-preview) ·
 [Pages deployment](https://8c1b883f.probestep.pages.dev/)
 
 The Experiments introduction distinguishes the earlier automatic-use pilot
