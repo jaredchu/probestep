@@ -88,6 +88,16 @@ The field observations used an earlier explicitly invoked Codex draft. The
 preview.2 replays used synthetic fixtures and are reported separately from the
 Claude Code installation check.
 
+On December 12, 2026, Cloudflare Pages published the retirement notebook from
+[`d84cbed`](https://github.com/jaredchu/probestep/commit/d84cbed8384c857e2afead7823d09a48de10fb08).
+All 11 public resources matched the published files byte for byte. The `www`
+redirect preserved the tested path and query string. Fresh unpinned Skills CLI
+discovery found no skill. Both tagged skill files and the legacy README
+anchors were available after publication. The skills.sh listing still showed
+an installation command at the time of verification.
+[Pages deployment](https://e16663c4.probestep.pages.dev/) ·
+[Retirement notice](https://probestep.com/#try-the-preview)
+
 On 2026-12-10, the Experiments page published a
 [diagnostic inputs and verdicts note](https://probestep.com/experiments/#diagnostic-inputs-and-verdicts)
 from [`1ed751a`](https://github.com/jaredchu/probestep/commit/1ed751a1edcdb04c7bd04ca6399b1c9aa241ed9a).
