@@ -30,7 +30,12 @@ results, and limits of the skill experiments.
   covers the 30 comparison sessions only. The capped case accounts for the
   single unresolved answer. Interfaces differed; no storage winner or benefit
   in ordinary work was established. Real-work enrollment and private records
-  remain outside this publication.
+  remain outside this publication. All 13 production files matched
+  [`2c2d4de`](https://github.com/jaredchu/probestep/commit/2c2d4dea7f122610e52b1a19fc97d1ebc8bc8807)
+  byte for byte. The [live article](https://probestep.com/experiments/agent-notes/)
+  and [CSV](https://probestep.com/experiments/agent-notes/measurements.csv)
+  returned HTTP 200. The downloaded rows reproduced the reported counts.
+  [Pages deployment](https://a75ca39b.probestep.pages.dev/)
 
 - **Published December 24, 2026.** The [homepage source](../website/index.html)
   leads with the six ties. The [archive](../website/experiments/index.html#automatic-use)
