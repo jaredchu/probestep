@@ -24,11 +24,15 @@ results, and limits of the skill experiments.
 
 ## Progress
 
-- **Editorial revision, December 24, 2026.** The [homepage source](../website/index.html)
+- **Published December 24, 2026.** The [homepage source](../website/index.html)
   leads with the six ties. The [archive](../website/experiments/index.html#automatic-use)
   separates the automatic-use pilot from the same-case replays, explicit field
   observations and later retirement. This is a new presentation of existing
-  evidence, not a new trial. Public release remains subject to owner approval.
+  evidence, not a new trial. All 11 public files matched
+  [`c86ea26`](https://github.com/jaredchu/probestep/commit/c86ea2675c68fc9adec008b75fa4016aa59edd36)
+  byte for byte. The `www` redirect preserved the path and query, and the
+  Pages hostname retained `noindex`. [Live pilot](https://probestep.com/experiments/#automatic-use)
+  · [Pages deployment](https://39e858b3.probestep.pages.dev/)
 - **Retired skill.** The default branch now maintains the notebook. The two
   preview releases preserve the skill used in the experiments.
 - **Historical release** [v0.1.0-preview.2](https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.2)
