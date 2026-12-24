@@ -1,12 +1,13 @@
 # ProbeStep
 
-> An experiment notebook about checks that change an engineering decision. The ProbeStep skill is retired.
+> An AI engineering notebook about experiments that change decisions. The ProbeStep skill is retired.
 
 ## Notebook
 
-- [Home](https://probestep.com/) gives an illustrative checkpoint and the retirement notice.
+- [Home](https://probestep.com/) highlights findings, their limits and the retirement notice.
 - [Story](https://probestep.com/story/): How repeated attempts on hard tasks led to the skill.
 - [Experiments](https://probestep.com/experiments/): Matched trials, overhead, handoff safeguards, and their limits.
+- [Six-case Codex pilot](https://probestep.com/experiments/#automatic-use): Six ties, with two configuration replays on the same cases.
 - [Historical preview release](https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.2) preserves the preview and its original setup.
 - [Evaluation methods](https://github.com/jaredchu/probestep/blob/v0.1.0-preview.2/docs/evaluation.md): Procedures, results, and remaining questions.
 

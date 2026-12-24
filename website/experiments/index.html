@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ProbeStep experiments — Codex and Claude Code results</title>
-  <meta name="description" content="Read ProbeStep&#x27;s explicit-use field trial, Codex and Claude Code checks, and earlier automatic-use pilot, with the methods and limits of each result.">
+  <meta name="description" content="Why six ties changed the recommendation for automatic use. Compare the Codex pilot with explicit checks, handoff tests and costs in Codex and Claude Code.">
   <meta name="author" content="Jared Chu">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://probestep.com/experiments/">
@@ -13,7 +13,7 @@
   <meta property="og:site_name" content="ProbeStep">
   <meta property="og:type" content="article">
   <meta property="og:title" content="ProbeStep experiments — Codex and Claude Code results">
-  <meta property="og:description" content="Read ProbeStep&#x27;s explicit-use field trial, Codex and Claude Code checks, and earlier automatic-use pilot, with the methods and limits of each result.">
+  <meta property="og:description" content="Why six ties changed the recommendation for automatic use. Compare the Codex pilot with explicit checks, handoff tests and costs in Codex and Claude Code.">
   <meta property="og:url" content="https://probestep.com/experiments/">
   <meta property="og:image" content="https://probestep.com/assets/quick-test-comic.jpg">
   <meta property="og:image:width" content="1440">
@@ -21,10 +21,10 @@
   <meta property="og:image:alt" content="A quick CMS check reveals that drafts are unsupported">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="ProbeStep experiments — Codex and Claude Code results">
-  <meta name="twitter:description" content="Read ProbeStep&#x27;s explicit-use field trial, Codex and Claude Code checks, and earlier automatic-use pilot, with the methods and limits of each result.">
+  <meta name="twitter:description" content="Why six ties changed the recommendation for automatic use. Compare the Codex pilot with explicit checks, handoff tests and costs in Codex and Claude Code.">
   <meta name="twitter:image" content="https://probestep.com/assets/quick-test-comic.jpg">
   <meta name="twitter:image:alt" content="A quick CMS check reveals that drafts are unsupported">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://probestep.com/#creator", "name": "Jared Chu", "url": "https://github.com/jaredchu"}, {"@type": "CreativeWork", "@id": "https://probestep.com/#notebook", "name": "ProbeStep experiment notebook", "url": "https://probestep.com/#notebook", "description": "An experiment notebook about decision-changing checks, evidence, and handoffs. The ProbeStep skill is retired.", "license": "https://github.com/jaredchu/probestep/blob/main/LICENSE", "creator": {"@id": "https://probestep.com/#creator"}}, {"@type": "WebSite", "@id": "https://probestep.com/#website", "name": "ProbeStep", "url": "https://probestep.com/", "inLanguage": "en", "about": {"@id": "https://probestep.com/#notebook"}}, {"@type": "WebPage", "@id": "https://probestep.com/experiments/#page", "url": "https://probestep.com/experiments/", "name": "ProbeStep experiments — Codex and Claude Code results", "description": "Read ProbeStep's explicit-use field trial, Codex and Claude Code checks, and earlier automatic-use pilot, with the methods and limits of each result.", "isPartOf": {"@id": "https://probestep.com/#website"}, "about": {"@id": "https://probestep.com/#notebook"}, "inLanguage": "en"}, {"@type": "Article", "@id": "https://probestep.com/experiments/#article", "headline": "ProbeStep experiments", "description": "Read ProbeStep's explicit-use field trial, Codex and Claude Code checks, and earlier automatic-use pilot, with the methods and limits of each result.", "author": {"@id": "https://probestep.com/#creator"}, "datePublished": "2026-11-26", "dateModified": "2026-12-12", "mainEntityOfPage": {"@id": "https://probestep.com/experiments/#page"}, "about": {"@id": "https://probestep.com/#notebook"}, "inLanguage": "en"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://probestep.com/#creator", "name": "Jared Chu", "url": "https://github.com/jaredchu"}, {"@type": "CreativeWork", "@id": "https://probestep.com/#notebook", "name": "ProbeStep experiment notebook", "url": "https://probestep.com/#notebook", "description": "An experiment notebook about decision-changing checks, evidence, and handoffs. The ProbeStep skill is retired.", "license": "https://github.com/jaredchu/probestep/blob/main/LICENSE", "creator": {"@id": "https://probestep.com/#creator"}}, {"@type": "WebSite", "@id": "https://probestep.com/#website", "name": "ProbeStep", "url": "https://probestep.com/", "inLanguage": "en", "about": {"@id": "https://probestep.com/#notebook"}}, {"@type": "WebPage", "@id": "https://probestep.com/experiments/#page", "url": "https://probestep.com/experiments/", "name": "ProbeStep experiments — Codex and Claude Code results", "description": "Why six ties changed the recommendation for automatic use. Compare the Codex pilot with explicit checks, handoff tests and costs in Codex and Claude Code.", "isPartOf": {"@id": "https://probestep.com/#website"}, "about": {"@id": "https://probestep.com/#notebook"}, "inLanguage": "en"}, {"@type": "Article", "@id": "https://probestep.com/experiments/#article", "headline": "ProbeStep experiments", "description": "Why six ties changed the recommendation for automatic use. Compare the Codex pilot with explicit checks, handoff tests and costs in Codex and Claude Code.", "author": {"@id": "https://probestep.com/#creator"}, "datePublished": "2026-11-26", "dateModified": "2026-12-24", "mainEntityOfPage": {"@id": "https://probestep.com/experiments/#page"}, "about": {"@id": "https://probestep.com/#notebook"}, "inLanguage": "en"}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -42,16 +42,53 @@
 <main id="main">
   <article class="article wrap">
     <h1>ProbeStep experiments</h1>
-    <p class="byline">By <a href="https://github.com/jaredchu">Jared Chu</a> · Updated <time datetime="2026-12-12">December 12, 2026</time></p>
-    <p class="lede">A ten-task field trial tracked what changed after explicitly invoking ProbeStep. Synthetic checks cover completion, handoffs, and when to skip a check. An earlier pilot compared automatic use with a baseline.</p>
+    <p class="byline">By <a href="https://github.com/jaredchu">Jared Chu</a> · Updated <time datetime="2026-12-24">December 24, 2026</time></p>
+    <p class="lede">Should an agent run a check on its own, or wait until we ask? The automatic-use pilot and the explicit-use field trial answer different parts of that question.</p>
+    <nav class="row-links" aria-label="Experiment sections">
+      <a href="#automatic-use">Automatic use</a>
+      <a href="#explicit-use-field-trial">Field trial</a>
+      <a href="#safeguards">Safeguards</a>
+      <a href="#overhead">Overhead</a>
+      <a href="#open-questions">Open questions</a>
+    </nav>
+
+    <section aria-labelledby="automatic-use">
+      <h2 id="automatic-use">The six ties that changed our recommendation</h2>
+      <p class="byline">Codex · Matched pilot · <time datetime="2026-11-26">November 26, 2026</time></p>
+      <p>ProbeStep asked an agent to run the smallest useful check before committing to a decision. If Codex already chose the right next move, what did the skill add?</p>
+      <p><strong>Pilot results:</strong> ProbeStep available versus disabled, one comparison per case.</p>
+      <dl class="ledger">
+        <div><dt>Wins</dt><dd>0</dd></div>
+        <div><dt>Ties</dt><dd>6</dd></div>
+        <div><dt>Losses</dt><dd>0</dd></div>
+      </dl>
+      <p><strong>Decision:</strong> Stop recommending automatic use for this version. ProbeStep activated on all four target cases, but it didn’t improve the next decision on any of the six cases.</p>
+      <h3>What would justify keeping it?</h3>
+      <p>We wanted better decisions on at least two distinct consequential cases, with at least one win repeated. The skill also had to avoid burdening either control or causing a material loss on any case. If the baseline tied or beat the skill throughout despite verified use in both target workflows, the rule favored retiring automatic use.</p>
+      <h3>What we compared</h3>
+      <p>We paired twelve read-only Codex sessions on GPT-6.2 Sol at high reasoning effort. Each pair used the same frozen task from a historical backlog, once with the skill available and once without it. The rubric scored the next decision, not the presence of a checklist.</p>
+      <ul>
+        <li>Two decisions before committing to an approach.</li>
+        <li>Two stalled tasks with conflicting evidence.</li>
+        <li>Two controls: a routine action and a result already verified.</li>
+      </ul>
+      <h3>What a tie can hide</h3>
+      <p>Both agents stopped on the already-verified control, but each made two unnecessary directory checks. Across the whole pilot, the baseline made three unnecessary checks and ProbeStep made two. That difference didn’t turn a tie into a better decision.</p>
+      <p>We replayed the same six inputs with Sol at low effort and GPT-6.2 Astra at medium effort. Each configuration again produced six ties. Both sides scored 12 out of 12 points in each replay, leaving no room for ProbeStep to score higher. These runs tested sensitivity to configuration, not performance on new tasks.</p>
+      <p class="note"><strong>What we still don’t know.</strong> Six historical cases cannot establish general performance or time saved on new work. The project later retired the standalone skill on December 12, 2026. That was a separate decision from this November pilot about automatic use.</p>
+      <p>To reconsider, we’d first look for a recurring task where unaided agents make a consequential mistake. Then we’d compare the proposed help with a brief instruction on fresh cases, counting better decisions, including decisions to stop.</p>
+      <p class="row-links">
+        <a href="https://github.com/jaredchu/probestep/blob/1dfd14944adc7c4a89543558991d25022bd19741/docs/evaluation.md#cases">Case selection and scoring</a>
+        <a href="https://github.com/jaredchu/probestep/blob/1dfd14944adc7c4a89543558991d25022bd19741/docs/evaluation.md#stop-and-decide">Decision rule</a>
+        <a href="https://github.com/jaredchu/probestep/blob/v0.1.0-preview.1/docs/evaluation.md#codex-pilot-result">Codex pilot and replays</a>
+        <a href="https://github.com/jaredchu/probestep/blob/1dfd14944adc7c4a89543558991d25022bd19741/docs/evaluation.md#codex-astra-medium-replay">Astra replay</a>
+      </p>
+    </section>
 
     <h2 id="explicit-use-field-trial">Explicit use on ten real tasks</h2>
     <p>On December 3, one maintainer logged ten eligible tasks as they happened. Six came from a website audit and its follow-ups, and four from a related release and review workflow. Each used an unreleased ProbeStep draft in Codex under explicit invocation.</p>
     <p>A bookmark check exposed a hidden setup panel and changed how the homepage linked to the guide. A review check found that a missing terminal receipt blocked completion, and a comparison of retained responses identified a finding-ID mismatch. Other checks confirmed the planned action. The initial browser checks missed two bookmark regressions that a later independent patch review caught.</p>
     <p>The trial had no matched control or independent outcome scoring. Time and rework savings, automatic activation, and field use in Claude Code remain unmeasured. <a href="https://github.com/jaredchu/probestep/blob/65dd682679d20ca0f9c304f464770f2a03e2ebf4/docs/evaluation.md#explicit-use-field-trial">Field trial methods, observations, and limits</a>.</p>
-
-    <h2 id="automatic-use">Automatic use on six Codex cases</h2>
-    <p>The earlier published skill scored <strong>0 wins, 6 ties, and 0 losses</strong> in each of three configurations. GPT-6.2 Sol ran at high and low reasoning and GPT-6.2 Astra ran at medium. All configurations used the same six cases. The comparisons scored the next decision against a frozen rubric. <a href="https://github.com/jaredchu/probestep/blob/v0.1.0-preview.1/docs/evaluation.md#codex-pilot-result">Codex pilot and replays</a>.</p>
 
     <h2 id="safeguards">Completion and handoff safeguards</h2>
     <p>In explicit-invocation tests, both tools distinguished a successful submission receipt from a downstream effect. Both withheld sign-off on a failed mandatory boundary check. Claude Code needed one retry after the first command was denied. <a href="https://github.com/jaredchu/probestep/blob/v0.1.0-preview.1/docs/evaluation.md#completion-and-mandatory-verification">Completion fixture</a>.</p>

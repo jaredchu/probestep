@@ -1,7 +1,8 @@
 # ProbeStep
 
-ProbeStep is an [experiment notebook](https://probestep.com/) about the checks
-that change an engineering decision. The standalone skill was retired on
+ProbeStep is an [experiment notebook](https://probestep.com/) about AI-assisted
+engineering. We report what we compared, what happened, and which decision
+the evidence changed. The standalone skill was retired on
 December 12, 2026. The [story](https://probestep.com/story/) and
 [experiments](https://probestep.com/experiments/) describe what we tried, what
 the tests showed, and which questions stayed open.
@@ -13,7 +14,7 @@ For example, before building a CMS integration, check whether its API supports t
 
 ![A quick CMS test says “Drafts unsupported.” A coding agent starts erasing its integration blueprint and says, “Good thing I wrote the plan in pencil.”](website/assets/quick-test-comic.jpg)
 
-The earlier Codex pilot tied the baseline on all six cases across three model configurations. Later fixture tests exercised completion evidence, handoffs, and the pause after three discretionary probes. [Evaluation methods and results](docs/evaluation.md)
+The [earlier Codex pilot](https://probestep.com/experiments/#automatic-use) tied the baseline on all six cases across three model configurations. Later fixture tests exercised completion evidence, handoffs, and the pause after three discretionary probes. [Evaluation methods and results](docs/evaluation.md)
 
 <a name="install-with-the-skills-cli"></a>
 <a name="clone-the-preview-for-manual-installation"></a>

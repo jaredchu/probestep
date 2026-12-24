@@ -2,8 +2,10 @@
 
 ## Purpose
 
-Maintain an experiment notebook about checks that change an engineering
-decision. The [README](../README.md) explains retirement and points to the
+Maintain an experiment notebook about decisions in AI-assisted engineering.
+Publish cross-project studies and early investigations here. For experiments
+owned by another product, link to its evidence instead of duplicating it.
+The [README](../README.md) explains retirement and points to the
 historical previews. The [evaluation](evaluation.md) retains the methods,
 results, and limits of the skill experiments.
 
@@ -22,6 +24,11 @@ results, and limits of the skill experiments.
 
 ## Progress
 
+- **Editorial revision, December 24, 2026.** The [homepage source](../website/index.html)
+  leads with the six ties. The [archive](../website/experiments/index.html#automatic-use)
+  separates the automatic-use pilot from the same-case replays, explicit field
+  observations and later retirement. This is a new presentation of existing
+  evidence, not a new trial. Public release remains subject to owner approval.
 - **Retired skill.** The default branch now maintains the notebook. The two
   preview releases preserve the skill used in the experiments.
 - **Historical release** [v0.1.0-preview.2](https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.2)

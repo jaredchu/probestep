@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ProbeStep — Experiment notebook</title>
-  <meta name="description" content="An experiment notebook about decision-changing checks, evidence, and handoffs. The ProbeStep skill is retired.">
+  <title>ProbeStep — AI engineering experiments</title>
+  <meta name="description" content="How do coding agents make decisions? Read the six-case Codex pilot, field observations and costs behind the retired ProbeStep skill.">
   <meta name="author" content="Jared Chu">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://probestep.com/">
@@ -12,19 +12,19 @@
   <link rel="stylesheet" href="/assets/site.css">
   <meta property="og:site_name" content="ProbeStep">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="ProbeStep — Experiment notebook">
-  <meta property="og:description" content="An experiment notebook about decision-changing checks, evidence, and handoffs. The ProbeStep skill is retired.">
+  <meta property="og:title" content="ProbeStep — AI engineering experiments">
+  <meta property="og:description" content="How do coding agents make decisions? Read the six-case Codex pilot, field observations and costs behind the retired ProbeStep skill.">
   <meta property="og:url" content="https://probestep.com/">
   <meta property="og:image" content="https://probestep.com/assets/quick-test-comic.jpg">
   <meta property="og:image:width" content="1440">
   <meta property="og:image:height" content="720">
   <meta property="og:image:alt" content="A quick CMS check reveals that drafts are unsupported">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="ProbeStep — Experiment notebook">
-  <meta name="twitter:description" content="An experiment notebook about decision-changing checks, evidence, and handoffs. The ProbeStep skill is retired.">
+  <meta name="twitter:title" content="ProbeStep — AI engineering experiments">
+  <meta name="twitter:description" content="How do coding agents make decisions? Read the six-case Codex pilot, field observations and costs behind the retired ProbeStep skill.">
   <meta name="twitter:image" content="https://probestep.com/assets/quick-test-comic.jpg">
   <meta name="twitter:image:alt" content="A quick CMS check reveals that drafts are unsupported">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://probestep.com/#creator", "name": "Jared Chu", "url": "https://github.com/jaredchu"}, {"@type": "CreativeWork", "@id": "https://probestep.com/#notebook", "name": "ProbeStep experiment notebook", "url": "https://probestep.com/#notebook", "description": "An experiment notebook about decision-changing checks, evidence, and handoffs. The ProbeStep skill is retired.", "license": "https://github.com/jaredchu/probestep/blob/main/LICENSE", "creator": {"@id": "https://probestep.com/#creator"}}, {"@type": "WebSite", "@id": "https://probestep.com/#website", "name": "ProbeStep", "url": "https://probestep.com/", "inLanguage": "en", "about": {"@id": "https://probestep.com/#notebook"}}, {"@type": "WebPage", "@id": "https://probestep.com/#page", "url": "https://probestep.com/", "name": "ProbeStep — Experiment notebook", "description": "An experiment notebook about decision-changing checks, evidence, and handoffs. The ProbeStep skill is retired.", "isPartOf": {"@id": "https://probestep.com/#website"}, "about": {"@id": "https://probestep.com/#notebook"}, "inLanguage": "en"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://probestep.com/#creator", "name": "Jared Chu", "url": "https://github.com/jaredchu"}, {"@type": "CreativeWork", "@id": "https://probestep.com/#notebook", "name": "ProbeStep experiment notebook", "url": "https://probestep.com/#notebook", "description": "An experiment notebook about decision-changing checks, evidence, and handoffs. The ProbeStep skill is retired.", "license": "https://github.com/jaredchu/probestep/blob/main/LICENSE", "creator": {"@id": "https://probestep.com/#creator"}}, {"@type": "WebSite", "@id": "https://probestep.com/#website", "name": "ProbeStep", "url": "https://probestep.com/", "inLanguage": "en", "about": {"@id": "https://probestep.com/#notebook"}}, {"@type": "WebPage", "@id": "https://probestep.com/#page", "url": "https://probestep.com/", "name": "ProbeStep — AI engineering experiments", "description": "How do coding agents make decisions? Read the six-case Codex pilot, field observations and costs behind the retired ProbeStep skill.", "isPartOf": {"@id": "https://probestep.com/#website"}, "about": {"@id": "https://probestep.com/#notebook"}, "inLanguage": "en"}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -40,15 +40,59 @@
   </div>
 </header>
 <main id="main">
-  <section class="hero wrap">
+  <section class="hero wrap" aria-labelledby="question">
     <div>
-      <p class="eyebrow">Experiment notebook · Skill retired</p>
-      <h1>Find the smallest useful check.</h1>
-      <p class="lede">ProbeStep collects experiments about one question. What is the smallest check that could change your next action?</p>
+      <p class="eyebrow">AI engineering / Experiment notebook</p>
+      <h1 id="question">What changed <em>the decision?</em></h1>
+      <p class="lede">We test how coding agents work. Each entry starts with a choice an engineer faced and ends with what the evidence justified.</p>
       <div class="actions">
-        <a class="button" href="/experiments/">Read the experiments</a>
-        <a href="https://github.com/jaredchu/probestep">View the GitHub repository</a>
+        <a class="button" href="/experiments/#automatic-use">Read the six-case study →</a>
+        <a href="#notebook">Browse the notebook</a>
       </div>
+      <p class="figure-label">The ProbeStep skill is retired. <a href="#try-the-preview">See its history</a>.</p>
+    </div>
+    <aside class="sheet" aria-labelledby="pilot">
+      <div class="folio"><span>Pilot 01</span><time datetime="2026-11-26">Codex · Nov 26, 2026</time></div>
+      <h2 id="pilot">Did automatic use of ProbeStep improve the next decision?</h2>
+      <div class="ties" aria-hidden="true"><span>=</span><span>=</span><span>=</span><span>=</span><span>=</span><span>=</span></div>
+      <p><strong>Six cases. Six ties.</strong> Codex scored equally well with the skill available and without it.</p>
+      <p>We stopped recommending automatic use. Whether it saves time on new tasks is still open.</p>
+    </aside>
+  </section>
+  <section class="wrap notebook" aria-labelledby="notebook">
+    <h2 id="notebook">From the notebook</h2>
+    <article class="entry">
+      <div><span class="eyebrow">Field observation</span><time datetime="2026-12-03">Dec 3, 2026</time></div>
+      <div>
+        <h3><a href="/experiments/#explicit-use-field-trial">When did an explicit check change the plan?</a></h3>
+        <p>A check exposed a hidden setup panel, but initial checks missed two bookmark regressions. One maintainer logged ten tasks without a comparison group.</p>
+      </div>
+      <span class="outcome">Savings unknown</span>
+    </article>
+    <article class="entry">
+      <div><span class="eyebrow">Matched pilot</span><time datetime="2026-11-26">Nov 26, 2026</time></div>
+      <div>
+        <h3><a href="/experiments/#automatic-use">The six ties that changed our recommendation</a></h3>
+        <p>The skill ran on all four target cases. Its checkpoint appeared, but the decisions didn’t improve.</p>
+      </div>
+      <span class="outcome">Automatic use dropped</span>
+    </article>
+    <article class="entry">
+      <span class="eyebrow">Control test</span>
+      <div>
+        <h3><a href="/experiments/#overhead">What did an unused skill cost?</a></h3>
+        <p>Four matched pairs per client, one filename ambiguity. No extra checks or turns. Mean input per run, including cache, rose by 2 tokens in Codex and 101 in Claude Code.</p>
+      </div>
+      <span class="outcome">One prompt only</span>
+    </article>
+    <p><a href="/experiments/">Read all experiment notes →</a></p>
+  </section>
+  <section class="wrap examples" aria-labelledby="examples">
+    <div>
+      <h2 id="examples">How we report a test</h2>
+      <p>We name the alternative, show what happened, and say what would change our minds. Repeating a test on the same task never counts as a new case.</p>
+      <p>The original checkpoint and comic illustrate the idea. Neither is a measured result.</p>
+      <p><a href="/story/">Read how ProbeStep started</a> or explore the <a href="https://github.com/jaredchu/ai-workflow-chatbot/blob/main/docs/workflow-guide.md">chatbot workflow</a>.</p>
     </div>
     <figure class="checkpoint" aria-labelledby="checkpoint-title">
       <h2 id="checkpoint-title">ProbeStep checkpoint</h2>
@@ -65,23 +109,9 @@
     <img src="/assets/quick-test-comic.jpg" width="1440" height="720" loading="lazy"
          alt="A quick CMS test says “Drafts unsupported.” A coding agent starts erasing its integration blueprint and says, “Good thing I wrote the plan in pencil.”">
   </figure>
-  <section class="section wrap" aria-labelledby="notebook">
-    <h2 id="notebook">The experiment notebook</h2>
-    <div class="cards">
-      <article class="card">
-        <h3><a href="/story/">Why ProbeStep exists</a></h3>
-        <p>Repeated checks on difficult tasks led to a small rule. The next check earns its place only when a plausible result could change the decision.</p>
-      </article>
-      <article class="card">
-        <h3><a href="/experiments/">What the tests found</a></h3>
-        <p>The earlier Codex pilot tied the baseline on all six cases. Later fixture tests checked completion, evidence handoffs, and when to pause.</p>
-      </article>
-    </div>
-    <p>See how one check with a mock provider shaped conversation history in the <a href="https://github.com/jaredchu/ai-workflow-chatbot/blob/main/docs/workflow-guide.md">chatbot workflow guide</a>.</p>
-  </section>
   <section class="section wrap" aria-labelledby="try-the-preview">
     <h2 id="try-the-preview">The skill is retired</h2>
-    <p>ProbeStep continues as an experiment notebook. The preview releases preserve the historical skill and the setup used in the experiments.</p>
+    <p>We retired the standalone skill on December 12, 2026. ProbeStep continues as an experiment notebook. The preview releases preserve the historical skill and the setup used in the experiments.</p>
     <p class="row-links"><a href="https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.1">Preview.1 release notes</a><a href="https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.2">Preview.2 release notes</a><a href="https://github.com/jaredchu/probestep#historical-previews">Remove an existing install</a></p>
   </section>
 </main>
