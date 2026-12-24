@@ -24,6 +24,14 @@ results, and limits of the skill experiments.
 
 ## Progress
 
+- **December 24, 2026 · Illustrated notebook.** The [homepage](https://probestep.com/)
+  now leads to the latest study. The README and site share [Wrong Planet](https://probestep.com/assets/delivery.svg),
+  a fictional three-panel comic. The research text, measurements and previous
+  anchors are unchanged. Independent review and 50 WebKit layout checks passed.
+  All 16 production resources matched [`310828f`](https://github.com/jaredchu/probestep/commit/310828f2f22fc471afbafdb3f6877a43f922daef),
+  including the old comic URL and the 404 response. The GitHub README's image
+  matched the new public SVG. [Pages deployment](https://6267f1d1.probestep.pages.dev/)
+
 - **December 24, 2026 · [Private notebook study](../website/experiments/agent-notes/index.html).**
   Two warm-up sessions, six searchable pairs and six opaque-file triads are
   separate synthetic checks. The [CSV](../website/experiments/agent-notes/measurements.csv)
