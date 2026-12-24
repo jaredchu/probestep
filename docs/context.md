@@ -24,6 +24,14 @@ results, and limits of the skill experiments.
 
 ## Progress
 
+- **December 24, 2026 · [Private notebook study](../website/experiments/agent-notes/index.html).**
+  Two warm-up sessions, six searchable pairs and six opaque-file triads are
+  separate synthetic checks. The [CSV](../website/experiments/agent-notes/measurements.csv)
+  covers the 30 comparison sessions only. The capped case accounts for the
+  single unresolved answer. Interfaces differed; no storage winner or benefit
+  in ordinary work was established. Real-work enrollment and private records
+  remain outside this publication.
+
 - **Published December 24, 2026.** The [homepage source](../website/index.html)
   leads with the six ties. The [archive](../website/experiments/index.html#automatic-use)
   separates the automatic-use pilot from the same-case replays, explicit field
@@ -91,7 +99,7 @@ results, and limits of the skill experiments.
 
 ## Website
 
-The Cloudflare Pages project `probestep` uses `website/` as its static upload directory. The homepage, story, and experiments each declare their canonical URL on `https://probestep.com`. A host-specific response header excludes the Pages fallback hostname from indexing. Keep the XML sitemap in sync when adding public pages. The notebook links to the historical releases and records the limits of each experiment alongside the results.
+The Cloudflare Pages project `probestep` uses `website/` as its static upload directory. The homepage, story, experiments and study pages each declare their canonical URL on `https://probestep.com`. A host-specific response header excludes the Pages fallback hostname from indexing. Keep the XML sitemap in sync when adding public pages. The notebook links to the historical releases and records the limits of each experiment alongside the results.
 
 The Experiments page presents the [ten-task field trial](https://probestep.com/experiments/#explicit-use-field-trial)
 and [preview.2 Codex regression checks](https://probestep.com/experiments/#preview-2-codex-replays).

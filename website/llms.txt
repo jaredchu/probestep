@@ -7,6 +7,7 @@
 - [Home](https://probestep.com/) highlights findings, their limits and the retirement notice.
 - [Story](https://probestep.com/story/): How repeated attempts on hard tasks led to the skill.
 - [Experiments](https://probestep.com/experiments/): Matched trials, overhead, handoff safeguards, and their limits.
+- [Private notebooks](https://probestep.com/experiments/agent-notes/): Synthetic comparisons of searchable headers and opaque files. Markdown and SQLite offered different interfaces; no real-work pairs were run.
 - [Six-case Codex pilot](https://probestep.com/experiments/#automatic-use): Six ties, with two configuration replays on the same cases.
 - [Historical preview release](https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.2) preserves the preview and its original setup.
 - [Evaluation methods](https://github.com/jaredchu/probestep/blob/v0.1.0-preview.2/docs/evaluation.md): Procedures, results, and remaining questions.

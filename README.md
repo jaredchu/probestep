@@ -7,6 +7,11 @@ December 12, 2026. The [story](https://probestep.com/story/) and
 [experiments](https://probestep.com/experiments/) describe what we tried, what
 the tests showed, and which questions stayed open.
 
+[When does a coding agent need a private notebook?](https://probestep.com/experiments/agent-notes/)
+compares resource discovery with a job log, a Markdown list and a SQLite
+prototype. The [measurements](https://probestep.com/experiments/agent-notes/measurements.csv)
+cover two synthetic comparisons, not the warm-up or a real-world trial.
+
 > Run the smallest authorized check on the actual path that could change your
 > next action. Then act on the result.
 
