@@ -1,23 +1,19 @@
 # ProbeStep
 
-ProbeStep is an [experiment notebook](https://probestep.com/) about AI-assisted
-engineering. We report what we compared, what happened, and which decision
-the evidence changed. The standalone skill was retired on
-December 12, 2026. The [story](https://probestep.com/story/) and
-[experiments](https://probestep.com/experiments/) describe what we tried, what
-the tests showed, and which questions stayed open.
+[Notebook](https://probestep.com/) · [Experiments](https://probestep.com/experiments/) · [Origin story](https://probestep.com/story/) · [Historical previews](#historical-previews)
+
+**An engineering notebook about coding agents.** We publish the question, the comparison and the decision the evidence changed. The original skill was retired on December 12, 2026.
+
+![A robot says “Sent!” A letter crosses space. But delivered? An alien holds it up and asks, “Is this for Earth?”](website/assets/delivery.svg)
+
+*Wrong Planet* · A fictional example. A receipt confirms submission. Check the intended destination before calling it a delivery.
+
+## From the notebook
 
 [When does a coding agent need a private notebook?](https://probestep.com/experiments/agent-notes/)
 compares resource discovery with a job log, a Markdown list and a SQLite
 prototype. The [measurements](https://probestep.com/experiments/agent-notes/measurements.csv)
 cover two synthetic comparisons, not the warm-up or a real-world trial.
-
-> Run the smallest authorized check on the actual path that could change your
-> next action. Then act on the result.
-
-For example, before building a CMS integration, check whether its API supports the one draft operation the project depends on. When an acceptance test fails despite passing unit tests, compare their conditions and find where the behavior first differs.
-
-![A quick CMS test says “Drafts unsupported.” A coding agent starts erasing its integration blueprint and says, “Good thing I wrote the plan in pencil.”](website/assets/quick-test-comic.jpg)
 
 The [earlier Codex pilot](https://probestep.com/experiments/#automatic-use) tied the baseline on all six cases across three model configurations. Later fixture tests exercised completion evidence, handoffs, and the pause after three discretionary probes. [Evaluation methods and results](docs/evaluation.md)
 

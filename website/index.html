@@ -8,125 +8,108 @@
   <meta name="author" content="Jared Chu">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://probestep.com/">
-  <link rel="icon" href="/assets/mark.png" type="image/png" sizes="64x64">
+  <link rel="icon" href="/assets/probe.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/site.css">
   <meta property="og:site_name" content="ProbeStep">
   <meta property="og:type" content="website">
   <meta property="og:title" content="ProbeStep — AI engineering experiments">
   <meta property="og:description" content="What changes a coding agent’s next decision? Read the private notebook comparison, the six-case Codex pilot and field observations from ProbeStep.">
   <meta property="og:url" content="https://probestep.com/">
-  <meta property="og:image" content="https://probestep.com/assets/quick-test-comic.jpg">
-  <meta property="og:image:width" content="1440">
-  <meta property="og:image:height" content="720">
-  <meta property="og:image:alt" content="A quick CMS check reveals that drafts are unsupported">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image" content="https://probestep.com/assets/mark.png">
+  <meta property="og:image:alt" content="ProbeStep">
+  <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="ProbeStep — AI engineering experiments">
   <meta name="twitter:description" content="What changes a coding agent’s next decision? Read the private notebook comparison, the six-case Codex pilot and field observations from ProbeStep.">
-  <meta name="twitter:image" content="https://probestep.com/assets/quick-test-comic.jpg">
-  <meta name="twitter:image:alt" content="A quick CMS check reveals that drafts are unsupported">
+  <meta name="twitter:image" content="https://probestep.com/assets/mark.png">
+  <meta name="twitter:image:alt" content="ProbeStep">
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://probestep.com/#creator", "name": "Jared Chu", "url": "https://github.com/jaredchu"}, {"@type": "CreativeWork", "@id": "https://probestep.com/#notebook", "name": "ProbeStep experiment notebook", "url": "https://probestep.com/#notebook", "description": "An experiment notebook about decision-changing checks, evidence, and handoffs. The ProbeStep skill is retired.", "license": "https://github.com/jaredchu/probestep/blob/main/LICENSE", "creator": {"@id": "https://probestep.com/#creator"}}, {"@type": "WebSite", "@id": "https://probestep.com/#website", "name": "ProbeStep", "url": "https://probestep.com/", "inLanguage": "en", "about": {"@id": "https://probestep.com/#notebook"}}, {"@type": "WebPage", "@id": "https://probestep.com/#page", "url": "https://probestep.com/", "name": "ProbeStep — AI engineering experiments", "description": "What changes a coding agent’s next decision? Read the private notebook comparison, the six-case Codex pilot and field observations from ProbeStep.", "isPartOf": {"@id": "https://probestep.com/#website"}, "about": {"@id": "https://probestep.com/#notebook"}, "inLanguage": "en"}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
+<header class="site-header" id="top">
   <div class="wrap bar">
-    <a class="brand" href="/"><img src="/assets/mark.png" alt="" width="64" height="64">ProbeStep</a>
-    <nav class="site-nav" aria-label="Main">
-      <a href="/" aria-current="page">Home</a>
-      <a href="/story/">Story</a>
+    <a class="brand" href="/"><img src="/assets/probe.svg" alt="" width="44" height="44">ProbeStep</a>
+    <nav aria-label="Main">
+      <a href="/" aria-current="page">Notebook</a>
       <a href="/experiments/">Experiments</a>
-      <a href="https://github.com/jaredchu/probestep">GitHub</a>
+      <a href="/story/">Story</a>
     </nav>
+    <a class="git" href="https://github.com/jaredchu/probestep">GitHub <span aria-hidden="true">↗</span></a>
   </div>
 </header>
 <main id="main">
-  <section class="hero wrap" aria-labelledby="question">
+  <section class="wrap hero" aria-labelledby="question">
     <div>
-      <p class="eyebrow">AI engineering / Experiment notebook</p>
-      <h1 id="question">What changed <em>the decision?</em></h1>
-      <p class="lede">We test how coding agents work. Each entry starts with a choice an engineer faced and ends with what the evidence justified.</p>
-      <div class="actions">
-        <a class="button" href="/experiments/#automatic-use">Read the six-case study →</a>
-        <a href="#notebook">Browse the notebook</a>
-      </div>
-      <p class="figure-label">The ProbeStep skill is retired. <a href="#try-the-preview">See its history</a>.</p>
+      <p class="eyebrow kicker">AI engineering notebook</p>
+      <h1 id="question">What changed<br><em>the decision?</em></h1>
+      <p class="lede">We test how coding agents work, publish what we found, and show which decisions the evidence changed.</p>
+      <div class="actions"><a class="button" href="/experiments/agent-notes/">Read the latest study <span aria-hidden="true">→</span></a><a href="#notebook">Browse notes ↓</a></div>
     </div>
-    <aside class="sheet" aria-labelledby="pilot">
-      <div class="folio"><span>Pilot 01</span><time datetime="2026-11-26">Codex · Nov 26, 2026</time></div>
-      <h2 id="pilot">Did automatic use of ProbeStep improve the next decision?</h2>
-      <div class="ties" aria-hidden="true"><span>=</span><span>=</span><span>=</span><span>=</span><span>=</span><span>=</span></div>
-      <p><strong>Six cases. Six ties.</strong> Codex scored equally well with the skill available and without it.</p>
-      <p>We stopped recommending automatic use. Whether it saves time on new tasks is still open.</p>
-    </aside>
+    <img class="cover" src="/assets/inspector.svg" width="570" height="444" alt="" fetchpriority="high">
   </section>
-  <section class="wrap notebook" aria-labelledby="notebook">
-    <h2 id="notebook">From the notebook</h2>
+  <section class="wrap entries" aria-labelledby="notebook">
+    <div class="section-title"><h2 id="notebook">From the notebook</h2><a href="/experiments/">All experiments →</a></div>
     <article class="entry">
-      <div><span class="eyebrow">Synthetic study</span><time datetime="2026-12-24">Dec 24, 2026</time></div>
-      <div>
+      <svg class="spot" width="64" height="64" viewBox="0 0 66 66" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path fill="#ffe592" d="M6 16h19l6 6h27v30H6z"/><path fill="#ffbf36" d="M6 52 13 28h50l-7 24z"/><path fill="#fff" d="M22 8h26v28H22z"/><path d="M28 16h13m-13 6h8"/><circle cx="42" cy="37" r="12" fill="#a7ede5"/><path d="m51 46 9 10" stroke-width="7"/></svg>
+      <div><div class="meta"><span class="eyebrow">Synthetic study</span><time datetime="2026-12-24">Dec 24, 2026</time></div>
         <h3><a href="/experiments/agent-notes/">When does a coding agent need a private notebook?</a></h3>
-        <p>To find one export, the agent inspected 12 files with the job log alone and one with either index. When the log already described the file, both indexes added work.</p>
-      </div>
-      <span class="outcome">6 of 6 with either index</span>
+        <p>To find one export, the agent inspected 12 files with the job log alone and one with either index. When the log already described the file, both indexes added work.</p></div>
+      <span class="go" aria-hidden="true">↗</span>
     </article>
     <article class="entry">
-      <div><span class="eyebrow">Field observation</span><time datetime="2026-12-03">Dec 3, 2026</time></div>
-      <div>
+      <svg class="spot" width="64" height="64" viewBox="0 0 66 66" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path fill="#fff" d="M6 10h41v31H26L13 51V41H6z"/><path fill="#ff896d" d="M25 24h34v25H48v10L37 49H25z"/><path d="m34 36 6 6 10-12M13 18h13"/></svg>
+      <div><div class="meta"><span class="eyebrow">Field observation</span><time datetime="2026-12-03">Dec 3, 2026</time></div>
         <h3><a href="/experiments/#explicit-use-field-trial">When did an explicit check change the plan?</a></h3>
-        <p>A check exposed a hidden setup panel, but initial checks missed two bookmark regressions. One maintainer logged ten tasks without a comparison group.</p>
-      </div>
-      <span class="outcome">Savings unknown</span>
+        <p>A check exposed a hidden setup panel, but initial checks missed two bookmark regressions. One maintainer logged ten tasks without a comparison group.</p></div>
+      <span class="go" aria-hidden="true">↗</span>
     </article>
     <article class="entry">
-      <div><span class="eyebrow">Matched pilot</span><time datetime="2026-11-26">Nov 26, 2026</time></div>
-      <div>
-        <h3><a href="/experiments/#automatic-use">The six ties that changed our recommendation</a></h3>
-        <p>The skill ran on all four target cases. Its checkpoint appeared, but the decisions didn’t improve.</p>
-      </div>
-      <span class="outcome">Automatic use dropped</span>
+      <svg class="spot" width="64" height="64" viewBox="0 0 66 66" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M6 14h41v41H6z" fill="#fff"/><path d="M14 8h41v40H14z" fill="#a8d1ff"/><path d="M25 23h19M25 33h19" stroke-width="5"/></svg>
+      <div><div class="meta"><span class="eyebrow">Matched pilot</span><time datetime="2026-11-26">Nov 26, 2026</time></div>
+        <h3><a id="pilot" href="/experiments/#automatic-use">The six ties that changed our recommendation</a></h3>
+        <p>The skill ran on all four target cases. Its checkpoint appeared, but the decisions didn’t improve.</p></div>
+      <span class="go" aria-hidden="true">↗</span>
     </article>
     <article class="entry">
-      <span class="eyebrow">Control test</span>
-      <div>
+      <svg class="spot" width="64" height="64" viewBox="0 0 66 66" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><circle cx="30" cy="34" r="22" fill="#83e1c4"/><path d="M30 12V5m-6 0h12M45 17l5-6m-2-2 5 5"/><circle cx="30" cy="34" r="15" fill="#fff"/><path d="m30 34 6-9m-6 9h-6"/></svg>
+      <div><div class="meta"><span class="eyebrow">Control test</span>Claude Code &amp; Codex</div>
         <h3><a href="/experiments/#overhead">What did an unused skill cost?</a></h3>
-        <p>Four matched pairs per client, one filename ambiguity. No extra checks or turns. Mean input per run, including cache, rose by 2 tokens in Codex and 101 in Claude Code.</p>
-      </div>
-      <span class="outcome">One prompt only</span>
+        <p>Four matched pairs per client, one filename ambiguity. No extra checks or turns. Mean input per run, including cache, rose by 2 tokens in Codex and 101 in Claude Code.</p></div>
+      <span class="go" aria-hidden="true">↗</span>
     </article>
-    <p><a href="/experiments/">Read all experiment notes →</a></p>
   </section>
-  <section class="wrap examples" aria-labelledby="examples">
-    <div>
-      <h2 id="examples">How we report a test</h2>
-      <p>We name the alternative, show what happened, and say what would change our minds. Repeating a test on the same task never counts as a new case.</p>
-      <p>The original checkpoint and comic illustrate the idea. Neither is a measured result.</p>
-      <p><a href="/story/">Read how ProbeStep started</a> or explore the <a href="https://github.com/jaredchu/ai-workflow-chatbot/blob/main/docs/workflow-guide.md">chatbot workflow</a>.</p>
-    </div>
-    <figure class="checkpoint" aria-labelledby="checkpoint-title">
-      <h2 id="checkpoint-title">ProbeStep checkpoint</h2>
-      <dl>
-        <div><dt>Decision</dt><dd>Can we confirm the export reached the subscriber?</dd></div>
-        <div><dt>Evidence</dt><dd>The gateway accepted the submission. The target subscriber's view has yet to be checked.</dd></div>
-        <div><dt>Smallest check</dt><dd>Read back the expected revision for that subscriber.</dd></div>
-        <div><dt>What changes</dt><dd>A match confirms delivery. An older revision keeps delivery open.</dd></div>
-      </dl>
-      <figcaption class="figure-label">Illustrative export scenario</figcaption>
+  <section class="dispatch" aria-labelledby="examples">
+    <div class="wrap">
+      <p class="eyebrow kicker">The comic strip</p>
+      <h2 id="examples">Sent. But did it arrive?</h2>
+      <figure class="comic" id="wrong-planet">
+      <div class="strip">
+        <img src="/assets/delivery.svg" width="1080" height="376" alt="A robot says “Sent!” A letter crosses space. But delivered? An alien holds it up and asks, “Is this for Earth?”">
+        <img src="/assets/delivery.svg" width="1080" height="376" alt="">
+        <img src="/assets/delivery.svg" width="1080" height="376" alt="">
+      </div>
+      <figcaption><b>Wrong Planet</b> · A fictional dispatch <a href="/assets/delivery.svg">Full size ↗</a></figcaption>
+      <details><summary>Comic transcript</summary><p>A robot says “Sent!” A letter crosses space. But delivered? An alien holds it up and asks, “Is this for Earth?”</p></details>
     </figure>
+      <details class="checkpoint"><summary id="checkpoint-title">What would you check next?</summary>
+        <p>A gateway receipt confirms submission. To verify delivery, open the intended subscriber’s view and compare the revision. An older copy leaves the question open.</p>
+        <p>Our experiments distinguish a check from the decision it changes. <a href="/experiments/#safeguards">See the handoff tests</a> or <a href="https://github.com/jaredchu/ai-workflow-chatbot/blob/main/docs/workflow-guide.md">explore a workflow example</a>.</p>
+      </details>
+    </div>
   </section>
-  <figure class="wrap probe-comic">
-    <img src="/assets/quick-test-comic.jpg" width="1440" height="720" loading="lazy"
-         alt="A quick CMS test says “Drafts unsupported.” A coding agent starts erasing its integration blueprint and says, “Good thing I wrote the plan in pencil.”">
-  </figure>
-  <section class="section wrap" aria-labelledby="try-the-preview">
-    <h2 id="try-the-preview">The skill is retired</h2>
-    <p>We retired the standalone skill on December 12, 2026. ProbeStep continues as an experiment notebook. The preview releases preserve the historical skill and the setup used in the experiments.</p>
-    <p class="row-links"><a href="https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.1">Preview.1 release notes</a><a href="https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.2">Preview.2 release notes</a><a href="https://github.com/jaredchu/probestep#historical-previews">Remove an existing install</a></p>
+  <section class="wrap history" aria-labelledby="try-the-preview">
+    <h2 id="try-the-preview">The skill is retired.</h2>
+    <div><p>ProbeStep began as a coding agent skill. After <a href="/experiments/#automatic-use">six ties in our pilot</a>, we stopped recommending automatic use. We retired the standalone skill on December 12, 2026. The notebook continues.</p>
+    <p><a href="/story/">Read the origin story →</a></p>
+    <p class="row-links"><a href="https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.1">Preview.1 release notes</a><a href="https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.2">Preview.2 release notes</a><a href="https://github.com/jaredchu/probestep#historical-previews">Remove an existing install</a></p></div>
   </section>
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <p>ProbeStep · Experiment notebook · <a href="https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.2">v0.1.0-preview.2</a> · <a href="https://github.com/jaredchu/probestep/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/jaredchu">Jared Chu</a></p>
-  </div>
+<footer>
+  <div class="wrap"><a class="brand" href="/"><img src="/assets/probe.svg" alt="" width="36" height="36">ProbeStep</a>
+    <span>By <a href="https://github.com/jaredchu">Jared Chu</a></span>
+    <a href="/#try-the-preview">Retired skill</a>
+    <a href="https://github.com/jaredchu/probestep/blob/main/LICENSE">MIT License</a>
+    <a class="up" href="#top">Back to top ↑</a></div>
 </footer>
 </body>
 </html>

@@ -4,7 +4,7 @@
 
 ## Notebook
 
-- [Home](https://probestep.com/) highlights findings, their limits and the retirement notice.
+- [Home](https://probestep.com/) links to the latest study, earlier findings and retirement notice. The comic is fiction, not evidence.
 - [Story](https://probestep.com/story/): How repeated attempts on hard tasks led to the skill.
 - [Experiments](https://probestep.com/experiments/): Matched trials, overhead, handoff safeguards, and their limits.
 - [Private notebooks](https://probestep.com/experiments/agent-notes/): Synthetic comparisons of searchable headers and opaque files. Markdown and SQLite offered different interfaces; no real-work pairs were run.

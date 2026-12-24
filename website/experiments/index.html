@@ -8,55 +8,66 @@
   <meta name="author" content="Jared Chu">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://probestep.com/experiments/">
-  <link rel="icon" href="/assets/mark.png" type="image/png" sizes="64x64">
+  <link rel="icon" href="/assets/probe.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/site.css">
   <meta property="og:site_name" content="ProbeStep">
   <meta property="og:type" content="article">
   <meta property="og:title" content="ProbeStep experiments — Coding agent decisions">
   <meta property="og:description" content="Compare private notes with a job log in a synthetic study. Explore the original ProbeStep pilot, field observations and checks in Codex and Claude Code.">
   <meta property="og:url" content="https://probestep.com/experiments/">
-  <meta property="og:image" content="https://probestep.com/assets/quick-test-comic.jpg">
-  <meta property="og:image:width" content="1440">
-  <meta property="og:image:height" content="720">
-  <meta property="og:image:alt" content="A quick CMS check reveals that drafts are unsupported">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image" content="https://probestep.com/assets/mark.png">
+  <meta property="og:image:alt" content="ProbeStep">
+  <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="ProbeStep experiments — Coding agent decisions">
   <meta name="twitter:description" content="Compare private notes with a job log in a synthetic study. Explore the original ProbeStep pilot, field observations and checks in Codex and Claude Code.">
-  <meta name="twitter:image" content="https://probestep.com/assets/quick-test-comic.jpg">
-  <meta name="twitter:image:alt" content="A quick CMS check reveals that drafts are unsupported">
+  <meta name="twitter:image" content="https://probestep.com/assets/mark.png">
+  <meta name="twitter:image:alt" content="ProbeStep">
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://probestep.com/#creator", "name": "Jared Chu", "url": "https://github.com/jaredchu"}, {"@type": "CreativeWork", "@id": "https://probestep.com/#notebook", "name": "ProbeStep experiment notebook", "url": "https://probestep.com/#notebook", "description": "An experiment notebook about decision-changing checks, evidence, and handoffs. The ProbeStep skill is retired.", "license": "https://github.com/jaredchu/probestep/blob/main/LICENSE", "creator": {"@id": "https://probestep.com/#creator"}}, {"@type": "WebSite", "@id": "https://probestep.com/#website", "name": "ProbeStep", "url": "https://probestep.com/", "inLanguage": "en", "about": {"@id": "https://probestep.com/#notebook"}}, {"@type": "WebPage", "@id": "https://probestep.com/experiments/#page", "url": "https://probestep.com/experiments/", "name": "ProbeStep experiments — Coding agent decisions", "description": "Compare private notes with a job log in a synthetic study. Explore the original ProbeStep pilot, field observations and checks in Codex and Claude Code.", "isPartOf": {"@id": "https://probestep.com/#website"}, "about": {"@id": "https://probestep.com/#notebook"}, "inLanguage": "en"}, {"@type": "Article", "@id": "https://probestep.com/experiments/#article", "headline": "ProbeStep experiments", "description": "Compare private notes with a job log in a synthetic study. Explore the original ProbeStep pilot, field observations and checks in Codex and Claude Code.", "author": {"@id": "https://probestep.com/#creator"}, "datePublished": "2026-11-26", "dateModified": "2026-12-24", "mainEntityOfPage": {"@id": "https://probestep.com/experiments/#page"}, "about": {"@id": "https://probestep.com/#notebook"}, "inLanguage": "en"}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
+<header class="site-header" id="top">
   <div class="wrap bar">
-    <a class="brand" href="/"><img src="/assets/mark.png" alt="" width="64" height="64">ProbeStep</a>
-    <nav class="site-nav" aria-label="Main">
-      <a href="/">Home</a>
-      <a href="/story/">Story</a>
+    <a class="brand" href="/"><img src="/assets/probe.svg" alt="" width="44" height="44">ProbeStep</a>
+    <nav aria-label="Main">
+      <a href="/">Notebook</a>
       <a href="/experiments/" aria-current="page">Experiments</a>
-      <a href="https://github.com/jaredchu/probestep">GitHub</a>
+      <a href="/story/">Story</a>
     </nav>
+    <a class="git" href="https://github.com/jaredchu/probestep">GitHub <span aria-hidden="true">↗</span></a>
   </div>
 </header>
-<main id="main">
-  <article class="article wrap">
-    <h1>ProbeStep experiments</h1>
+<main class="wrap reading archive" id="main">
+  <header class="intro"><p class="eyebrow">Research archive</p>
+    <h1>ProbeStep <em>experiments</em></h1>
     <p class="byline">By <a href="https://github.com/jaredchu">Jared Chu</a> · Updated <time datetime="2026-12-24">December 24, 2026</time></p>
-    <p class="eyebrow">Synthetic study · Resource discovery</p>
+  </header>
+  <div class="reading-grid">
+    <aside>
+      <nav class="contents" aria-label="On this page">
+        <strong>On this page</strong>
+        <a href="#agent-notes">Private notebooks</a>
+        <a href="#skill-trials">Skill trials</a>
+        <a href="#automatic-use">Automatic use</a>
+        <a href="#explicit-use-field-trial">Field trial</a>
+        <a href="#safeguards">Safeguards</a>
+        <a href="#diagnostic-inputs-and-verdicts">Diagnostic inputs</a>
+        <a href="#preview-2-codex-replays">Regression checks</a>
+        <a href="#overhead">Overhead</a>
+        <a href="#installation">Installation tests</a>
+        <a href="#open-questions">Open questions</a>
+
+      </nav>
+    </aside>
+    <article class="article">
+    <div class="feature"><svg class="spot" width="64" height="64" viewBox="0 0 66 66" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path fill="#ffe592" d="M6 16h19l6 6h27v30H6z"/><path fill="#ffbf36" d="M6 52 13 28h50l-7 24z"/><path fill="#fff" d="M22 8h26v28H22z"/><path d="M28 16h13m-13 6h8"/><circle cx="42" cy="37" r="12" fill="#a7ede5"/><path d="m51 46 9 10" stroke-width="7"/></svg><p class="eyebrow">Synthetic study · Resource discovery</p>
     <h2 id="agent-notes"><a href="/experiments/agent-notes/">When does a coding agent need a private notebook?</a></h2>
     <p>We compared a job log, a Markdown list and a SQLite tool. Both indexes answered the same six binary-file questions. The log alone left one unresolved under a command limit.</p>
-    <p><a href="/experiments/agent-notes/">Read the study and download the data →</a></p>
+    <p><a href="/experiments/agent-notes/">Read the study and download the data →</a></p></div>
 
     <h2 id="skill-trials">The original ProbeStep skill</h2>
     <p class="lede">Should an agent run a check on its own, or wait until we ask? The automatic-use pilot and the explicit-use field trial answer different parts of that question.</p>
-    <nav class="row-links" aria-label="Experiment sections">
-      <a href="#automatic-use">Automatic use</a>
-      <a href="#explicit-use-field-trial">Field trial</a>
-      <a href="#safeguards">Safeguards</a>
-      <a href="#overhead">Overhead</a>
-      <a href="#open-questions">Open questions</a>
-    </nav>
+
 
     <section aria-labelledby="automatic-use">
       <h2 id="automatic-use">The six ties that changed our recommendation</h2>
@@ -134,12 +145,15 @@
       <a href="https://github.com/jaredchu/probestep/blob/v0.1.0-preview.1/docs/evaluation.md">Read the v0.1.0-preview.1 evaluation snapshot</a>
       <a href="/story/">Read the project story</a>
     </p>
-  </article>
-</main>
-<footer class="site-footer">
-  <div class="wrap">
-    <p>ProbeStep · Experiment notebook · <a href="https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.2">v0.1.0-preview.2</a> · <a href="https://github.com/jaredchu/probestep/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/jaredchu">Jared Chu</a></p>
+    </article>
   </div>
+</main>
+<footer>
+  <div class="wrap"><a class="brand" href="/"><img src="/assets/probe.svg" alt="" width="36" height="36">ProbeStep</a>
+    <span>By <a href="https://github.com/jaredchu">Jared Chu</a></span>
+    <a href="/#try-the-preview">Retired skill</a>
+    <a href="https://github.com/jaredchu/probestep/blob/main/LICENSE">MIT License</a>
+    <a class="up" href="#top">Back to top ↑</a></div>
 </footer>
 </body>
 </html>

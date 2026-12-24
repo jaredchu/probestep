@@ -8,68 +8,91 @@
   <meta name="author" content="Jared Chu">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://probestep.com/story/">
-  <link rel="icon" href="/assets/mark.png" type="image/png" sizes="64x64">
+  <link rel="icon" href="/assets/probe.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/site.css">
   <meta property="og:site_name" content="ProbeStep">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Why ProbeStep exists — From stalled tasks to one useful check">
   <meta property="og:description" content="The story behind ProbeStep, from repeated checks on stalled tasks to an experimental workflow for evidence, handoffs, and knowing when to stop.">
   <meta property="og:url" content="https://probestep.com/story/">
-  <meta property="og:image" content="https://probestep.com/assets/quick-test-comic.jpg">
-  <meta property="og:image:width" content="1440">
-  <meta property="og:image:height" content="720">
-  <meta property="og:image:alt" content="A quick CMS check reveals that drafts are unsupported">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image" content="https://probestep.com/assets/mark.png">
+  <meta property="og:image:alt" content="ProbeStep">
+  <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Why ProbeStep exists — From stalled tasks to one useful check">
   <meta name="twitter:description" content="The story behind ProbeStep, from repeated checks on stalled tasks to an experimental workflow for evidence, handoffs, and knowing when to stop.">
-  <meta name="twitter:image" content="https://probestep.com/assets/quick-test-comic.jpg">
-  <meta name="twitter:image:alt" content="A quick CMS check reveals that drafts are unsupported">
+  <meta name="twitter:image" content="https://probestep.com/assets/mark.png">
+  <meta name="twitter:image:alt" content="ProbeStep">
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://probestep.com/#creator", "name": "Jared Chu", "url": "https://github.com/jaredchu"}, {"@type": "CreativeWork", "@id": "https://probestep.com/#notebook", "name": "ProbeStep experiment notebook", "url": "https://probestep.com/#notebook", "description": "An experiment notebook about decision-changing checks, evidence, and handoffs. The ProbeStep skill is retired.", "license": "https://github.com/jaredchu/probestep/blob/main/LICENSE", "creator": {"@id": "https://probestep.com/#creator"}}, {"@type": "WebSite", "@id": "https://probestep.com/#website", "name": "ProbeStep", "url": "https://probestep.com/", "inLanguage": "en", "about": {"@id": "https://probestep.com/#notebook"}}, {"@type": "WebPage", "@id": "https://probestep.com/story/#page", "url": "https://probestep.com/story/", "name": "Why ProbeStep exists — From stalled tasks to one useful check", "description": "The story behind ProbeStep, from repeated checks on stalled tasks to an experimental workflow for evidence, handoffs, and knowing when to stop.", "isPartOf": {"@id": "https://probestep.com/#website"}, "about": {"@id": "https://probestep.com/#notebook"}, "inLanguage": "en"}, {"@type": "Article", "@id": "https://probestep.com/story/#article", "headline": "Why ProbeStep exists", "description": "The story behind ProbeStep, from repeated checks on stalled tasks to an experimental workflow for evidence, handoffs, and knowing when to stop.", "author": {"@id": "https://probestep.com/#creator"}, "datePublished": "2026-11-26", "mainEntityOfPage": {"@id": "https://probestep.com/story/#page"}, "about": {"@id": "https://probestep.com/#notebook"}, "inLanguage": "en"}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
+<header class="site-header" id="top">
   <div class="wrap bar">
-    <a class="brand" href="/"><img src="/assets/mark.png" alt="" width="64" height="64">ProbeStep</a>
-    <nav class="site-nav" aria-label="Main">
-      <a href="/">Home</a>
-      <a href="/story/" aria-current="page">Story</a>
+    <a class="brand" href="/"><img src="/assets/probe.svg" alt="" width="44" height="44">ProbeStep</a>
+    <nav aria-label="Main">
+      <a href="/">Notebook</a>
       <a href="/experiments/">Experiments</a>
-      <a href="https://github.com/jaredchu/probestep">GitHub</a>
+      <a href="/story/" aria-current="page">Story</a>
     </nav>
+    <a class="git" href="https://github.com/jaredchu/probestep">GitHub <span aria-hidden="true">↗</span></a>
   </div>
 </header>
-<main id="main">
-  <article class="article wrap">
-    <h1>Why ProbeStep exists</h1>
+<main class="wrap reading story" id="main">
+  <header class="intro"><p class="eyebrow">Origin story</p>
+    <h1>Why ProbeStep <em>exists</em></h1>
     <p class="byline">By <a href="https://github.com/jaredchu">Jared Chu</a> · <time datetime="2026-11-26">November 26, 2026</time></p>
+  </header>
+  <div class="reading-grid">
+    <aside>
+      <nav class="contents" aria-label="On this page">
+        <strong>On this page</strong>
+        <a href="#learn">A stalled task</a>
+        <a href="#distinguish">The right check</a>
+        <a href="#ties">Six ties</a>
+        <a href="#stop">When to stop</a>
+        <a href="#wrong-planet">Comic strip</a>
+      </nav>
+    </aside>
+    <article class="article">
     <p class="lede">ProbeStep started with a familiar stall. The agent had tried several plausible things. The work still had the same symptom, and the next suggestion sounded like a repeat.</p>
     <ol class="timeline">
       <li>
-        <h2>Keep what the failed attempts taught</h2>
+        <h2 id="learn">Keep what the failed attempts taught</h2>
         <p>The first version was an unblock checklist. Its checkpoint gained a specific job over time. Record what was tested, the conditions, what happened, and where the next session can find the evidence. A ruled-out explanation is useful only within the conditions that ruled it out.</p>
       </li>
       <li>
-        <h2>Ask which result would change the decision</h2>
+        <h2 id="distinguish">Ask which result would change the decision</h2>
         <p>That rule also applies before a commitment. ProbeStep became a standalone skill for either moment. The checkpoint names the smallest check that can separate the remaining explanations, and explains why its scope is enough.</p>
       </li>
       <li>
-        <h2>Take the ties seriously</h2>
+        <h2 id="ties">Take the ties seriously</h2>
         <p>In the earlier Codex pilot, the available skill and the baseline reached equally good decisions across all six cases. Replaying the same cases at other reasoning settings yielded the same result. The preview shifted to explicit invocation while its benefit on new tasks was still open. <a href="/experiments/#automatic-use">Read the matched results</a>.</p>
       </li>
       <li>
-        <h2>Make the stop rule testable</h2>
+        <h2 id="stop">Make the stop rule testable</h2>
         <p>A receipt certifies the step it acknowledges. Claims about the requested effect need evidence of that effect. Mandatory checks keep their place when discretionary probing pauses. The preview also carries the count across handoffs and asks the owner to decide whether to continue after the third unresolved probe.</p>
       </li>
     </ol>
+    <figure class="comic" id="wrong-planet">
+      <div class="strip">
+        <img src="/assets/delivery.svg" width="1080" height="376" alt="A robot says “Sent!” A letter crosses space. But delivered? An alien holds it up and asks, “Is this for Earth?”">
+        <img src="/assets/delivery.svg" width="1080" height="376" alt="">
+        <img src="/assets/delivery.svg" width="1080" height="376" alt="">
+      </div>
+      <figcaption><b>Wrong Planet</b> · A fictional dispatch <a href="/assets/delivery.svg">Full size ↗</a></figcaption>
+      <details><summary>Comic transcript</summary><p>A robot says “Sent!” A letter crosses space. But delivered? An alien holds it up and asks, “Is this for Earth?”</p></details>
+    </figure>
     <p>The standalone skill was retired in December 2026. The notebook records the tests, the decisions they settled, and the questions that stayed open.</p>
     <p class="row-links"><a href="/experiments/">Read the experiment notes</a><a href="https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.2">Read the historical preview release</a></p>
-  </article>
-</main>
-<footer class="site-footer">
-  <div class="wrap">
-    <p>ProbeStep · Experiment notebook · <a href="https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.2">v0.1.0-preview.2</a> · <a href="https://github.com/jaredchu/probestep/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/jaredchu">Jared Chu</a></p>
+    </article>
   </div>
+</main>
+<footer>
+  <div class="wrap"><a class="brand" href="/"><img src="/assets/probe.svg" alt="" width="36" height="36">ProbeStep</a>
+    <span>By <a href="https://github.com/jaredchu">Jared Chu</a></span>
+    <a href="/#try-the-preview">Retired skill</a>
+    <a href="https://github.com/jaredchu/probestep/blob/main/LICENSE">MIT License</a>
+    <a class="up" href="#top">Back to top ↑</a></div>
 </footer>
 </body>
 </html>

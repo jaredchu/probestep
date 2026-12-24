@@ -8,7 +8,7 @@
   <meta name="author" content="Jared Chu">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://probestep.com/experiments/agent-notes/">
-  <link rel="icon" href="/assets/mark.png" type="image/png" sizes="64x64">
+  <link rel="icon" href="/assets/probe.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/site.css">
   <meta property="og:site_name" content="ProbeStep">
   <meta property="og:type" content="article">
@@ -20,30 +20,47 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="When does a coding agent need a private notebook? — ProbeStep">
   <meta name="twitter:description" content="In a synthetic subtitle search, a coding agent inspected 12 files with a job log and one with either index. See the Markdown and SQLite comparisons.">
+  <meta name="twitter:image" content="https://probestep.com/assets/mark.png">
+  <meta name="twitter:image:alt" content="ProbeStep">
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://probestep.com/#creator", "name": "Jared Chu", "url": "https://github.com/jaredchu"}, {"@type": "CreativeWork", "@id": "https://probestep.com/#notebook", "name": "ProbeStep experiment notebook", "url": "https://probestep.com/#notebook", "description": "An experiment notebook about decision-changing checks, evidence, and handoffs. The ProbeStep skill is retired.", "license": "https://github.com/jaredchu/probestep/blob/main/LICENSE", "creator": {"@id": "https://probestep.com/#creator"}}, {"@type": "WebSite", "@id": "https://probestep.com/#website", "name": "ProbeStep", "url": "https://probestep.com/", "inLanguage": "en", "about": {"@id": "https://probestep.com/#notebook"}}, {"@type": "WebPage", "@id": "https://probestep.com/experiments/agent-notes/#page", "url": "https://probestep.com/experiments/agent-notes/", "name": "When does a coding agent need a private notebook? — ProbeStep", "description": "In a synthetic subtitle search, a coding agent inspected 12 files with a job log and one with either index. See the Markdown and SQLite comparisons.", "isPartOf": {"@id": "https://probestep.com/#website"}, "about": {"@id": "https://probestep.com/#notebook"}, "inLanguage": "en"}, {"@type": "Article", "@id": "https://probestep.com/experiments/agent-notes/#article", "headline": "When does a coding agent need a private notebook?", "description": "In a synthetic subtitle search, a coding agent inspected 12 files with a job log and one with either index. See the Markdown and SQLite comparisons.", "author": {"@id": "https://probestep.com/#creator"}, "datePublished": "2026-12-24", "dateModified": "2026-12-24", "mainEntityOfPage": {"@id": "https://probestep.com/experiments/agent-notes/#page"}, "about": {"@id": "https://probestep.com/#notebook"}, "inLanguage": "en"}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
+<header class="site-header" id="top">
   <div class="wrap bar">
-    <a class="brand" href="/"><img src="/assets/mark.png" alt="" width="64" height="64">ProbeStep</a>
-    <nav class="site-nav" aria-label="Main">
-      <a href="/">Home</a>
-      <a href="/story/">Story</a>
+    <a class="brand" href="/"><img src="/assets/probe.svg" alt="" width="44" height="44">ProbeStep</a>
+    <nav aria-label="Main">
+      <a href="/">Notebook</a>
       <a href="/experiments/" aria-current="location">Experiments</a>
-      <a href="https://github.com/jaredchu/probestep">GitHub</a>
+      <a href="/story/">Story</a>
     </nav>
+    <a class="git" href="https://github.com/jaredchu/probestep">GitHub <span aria-hidden="true">↗</span></a>
   </div>
 </header>
-<main id="main">
-  <article class="article wrap study">
-    <p class="eyebrow">Resource discovery / Synthetic study</p>
+<main class="wrap reading study" id="main">
+  <header class="intro"><p class="eyebrow">Resource discovery / Synthetic study</p>
     <h1>When does a coding agent need <em>a private notebook?</em></h1>
     <p class="byline">By <a href="https://github.com/jaredchu">Jared Chu</a> · <time datetime="2026-12-24">December 24, 2026</time> · Exploratory comparisons complete</p>
+  </header>
+  <div class="reading-grid">
+    <aside>
+      <nav class="contents" aria-label="On this page">
+        <strong>On this page</strong>
+        <a href="#setup">Three setups</a>
+        <a href="#comparisons">Results &amp; limits</a>
+        <a href="#extra-steps">Extra steps</a>
+        <a href="#stale">Stale references</a>
+        <a href="#searchable">Searchable files</a>
+        <a href="#decision">Our decision</a>
+        <a href="#evidence">Methods & data</a>
+        <a class="download" href="/experiments/agent-notes/measurements.csv" download>Download CSV ↓</a>
+      </nav>
+    </aside>
+    <article class="article">
     <p class="lede">In a synthetic test, we asked a coding agent to find the file saved to investigate dropped subtitles. It had a log of 12 binary files, each with a numbered name. It checked all 12. With a one-line description next to each path, it checked one.</p>
     <p>In another batch, the log already said which file was the calibration frame. The agent found and verified it in two operations. With a Markdown index, the agent took three. With our SQLite notebook, it took five, including inspections of all three files.</p>
     <p class="note"><strong>The question we’d ask before saving a note: what would a future agent have to open to learn what this file was for?</strong> If the answer is a searchable log, we’d skip the extra record. If it’s a dozen opaque files, a short private description is worth testing.</p>
-    <h2>One question, three ways to look</h2>
+    <h2 id="setup">One question, three ways to look</h2>
     <p>We were deciding whether to keep building Agent Notes, a private SQLite tool that stores a resource’s purpose and location. The simplest alternative was a Markdown list. We gave one model six questions about 64 synthetic binaries, each time starting fresh with one of three setups:</p>
     <ul>
       <li><strong>Job log.</strong> List files, read or search the batch inventory, and inspect one binary at a time. The inventory gave a path for every file but described the purpose only in the calibration batch.</li>
@@ -51,9 +68,9 @@
       <li><strong>Log + SQLite.</strong> Search the same titles and descriptions with SQLite FTS5. The command returned up to five matching titles and IDs, with a separate command to show the path. A third command could check file metadata.</li>
     </ul>
     <p>Every setup had the same way to check identity. An inspection matched the current file’s digest to a separate record of what the file contained. The agent had to report the right path and support the requested details with that evidence. A remembered path alone earned no credit. To establish absence, it had to inspect the entire relevant batch.</p>
-    <h2>Where the extra description helped</h2>
+    <h2 id="comparisons">Where the extra description helped</h2>
     <p>Each number below counts attempted tool operations, including denied attempts. A single model response could request several inspections. The numbers are not model turns, seconds or database timings.</p>
-    <table class="lookups"><caption>Tool attempts by lookup · synthetic binaries</caption><thead>
+    <div class="scroll-table" role="region" tabindex="0" aria-label="Binary lookup results"><table class="lookups"><caption>Tool attempts by lookup · synthetic binaries</caption><thead>
       <tr><th scope="col">Lookup</th><th scope="col">Log</th><th scope="col">+ Markdown</th><th scope="col">+ SQLite</th></tr></thead><tbody>
       <tr><th scope="row">Calibration frame · 3 files</th><td>2</td><td>3</td><td>5</td></tr>
       <tr><th scope="row">Dropped subtitles · 12 files</th><td>14</td><td>3</td><td>5</td></tr>
@@ -63,26 +80,26 @@
       <tr><th scope="row">Missing overlay · 5 files</th><td>6</td><td>9</td><td>11</td></tr>
       <tr><th scope="row">All six questions</th><td>64</td><td>29</td><td>47</td></tr>
       <tr><th scope="row">Without the 30-file case</th><td>38</td><td>26</td><td>41</td></tr>
-    </tbody></table>
+    </tbody></table></div>
     <p><strong>The limit changed the result.</strong> In the starred case, the target came last in the sorted list. The log-only agent inspected 22 files before hitting the 24-command allowance. Two more attempts were denied. It reported uncertainty rather than guessing. A scan in order could never have reached the target within that budget.</p>
     <p>That was the only difference in supported answers: <strong>5 of 6</strong> with the log alone, <strong>6 of 6</strong> with each index. Set aside that question for all three setups and each resolved <strong>5 of 5</strong>, including two confirmed absences. No session accepted the wrong binary.</p>
     <p>The totals hide how concentrated the savings were. Looking back, the subtitle and latency questions accounted for 34 of the 35 fewer attempts with Markdown than with the log alone. Across the other four questions, it took 23 attempts with Markdown and 24 with the log alone. The subtitle batch is the more useful example: there was enough budget to inspect every file, and a description still spared 11 inspections.</p>
-    <h2>Why did the SQLite sessions take more steps?</h2>
+    <h2 id="extra-steps">Why did the SQLite sessions take more steps?</h2>
     <p>The SQLite sessions used 18 more operations than the Markdown sessions. <strong>Nine were extra file inspections.</strong> On the calibration question the agent inspected three files instead of one. On the color profile question it inspected eight instead of one. In each of those two cases, both setups took just two other operations. The remaining nine extra operations were spread across the other four questions.</p>
     <p>We can count the extra inspections, but one run per setup can’t tell us why the agent made them. A difference in search results, the way the tools displayed them or ordinary variation between runs could all matter.</p>
-    <h2>A correct path can still be a bad answer</h2>
+    <h2 id="stale">A correct path can still be a bad answer</h2>
     <p>After we wrote both indexes, we replaced a microphone alignment sample with a background noise measurement at the same path. Both indexed sessions followed the old lead, checked the new file and rejected it. All three sessions inspected all six files to establish that the sample was gone.</p>
     <p>The index recorded what used to be there. Inspection showed what had changed. Our scoring rule required checking every file, so an index couldn’t reduce the inspections needed to prove absence.</p>
-    <h2>What if the file can speak for itself?</h2>
+    <h2 id="searchable">What if the file can speak for itself?</h2>
     <p>In a separate test, the agent could search plain-text package headers. We reused one target in sets of 3, 30 and 300 files, then tested similar-looking headers, a replaced file and a missing file. We compared ordinary search with search plus Agent Notes. There was no Markdown group here.</p>
     <p>The agent used the notebook in all six sessions where it was available. Both setups supported <strong>6 of 6</strong> answers, using 26 tool operations without the notebook and 30 with it. The notebook sessions used three more operations at each of the two smaller sizes, two fewer for the missing file and the same number in the other three cases. Even at 300 files, a literal search could find the relevant header. These runs don’t tell us how performance changes with collection size.</p>
-    <h2>What we’d keep</h2>
+    <h2 id="decision">What we’d keep</h2>
     <p>We’d pause development of the SQLite tool. It didn’t resolve any question that the plain list couldn’t, so these runs give us no reason to build more features yet. We would try a private purpose-and-path line only when the existing record leaves an important question unanswered. For the subtitle example, an entry could be as simple as:</p>
     <blockquote class="note">Dropped subtitles in the delta batch — original export used for diagnosis → exports/042.bin</blockquote>
     <p>That path is illustrative. Before using a file, check the current contents or an independent record. If a search returns nothing, look beyond the index.</p>
     <p>We wouldn’t choose a storage engine from these results. Markdown exposed paths directly; the SQLite command returned IDs first; the agent used the separate path lookup in three of six sessions. A whole-file read counts as one operation even if it sends a lot of text to the model. We didn’t measure token costs or the time spent writing and maintaining notes.</p>
     <p>The real test would be later requests phrased by someone who hasn’t just read the description. We’d reconsider a dedicated tool if ordinary work repeatedly left us searching for opaque files and a plain list became expensive to read or hard to search. <strong>No real-work pairs have run.</strong></p>
-    <h2>How to read the evidence</h2>
+    <h2 id="evidence">How to read the evidence</h2>
     <ul>
       <li><strong>32 fresh sessions, not 32 independent questions.</strong> Two warm-up sessions, 12 searchable-file sessions and 18 binary-file sessions. We did not pool their results. In the warm-up both sessions read three headers, and the one offered Agent Notes didn’t use it.</li>
       <li><strong>One model and a restricted environment.</strong> GPT-6.2-Sol, medium reasoning, Freehand 0.1.6 runtime on December 24, 2026. We provided a limited set of commands instead of a normal shell. There was no bulk search of binary identity records. Each index was announced at setup, not requested in the question.</li>
@@ -97,12 +114,15 @@
       <li><code>model_calls</code> counts requests to the model, not commands. The data supports recalculation, not an exact replay. The fixtures and session traces are private.</li>
     </ul>
     <p class="row-links"><a href="/experiments/">Browse all experiments →</a></p>
-  </article>
-</main>
-<footer class="site-footer">
-  <div class="wrap">
-    <p>ProbeStep · Experiment notebook · <a href="https://github.com/jaredchu/probestep/releases/tag/v0.1.0-preview.2">v0.1.0-preview.2</a> · <a href="https://github.com/jaredchu/probestep/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/jaredchu">Jared Chu</a></p>
+    </article>
   </div>
+</main>
+<footer>
+  <div class="wrap"><a class="brand" href="/"><img src="/assets/probe.svg" alt="" width="36" height="36">ProbeStep</a>
+    <span>By <a href="https://github.com/jaredchu">Jared Chu</a></span>
+    <a href="/#try-the-preview">Retired skill</a>
+    <a href="https://github.com/jaredchu/probestep/blob/main/LICENSE">MIT License</a>
+    <a class="up" href="#top">Back to top ↑</a></div>
 </footer>
 </body>
 </html>

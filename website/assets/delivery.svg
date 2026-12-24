@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="376" viewBox="0 0 1080 376" role="img" aria-labelledby="title desc">
+ <title id="title">Wrong planet</title>
+ <desc id="desc">A robot says “Sent!” A letter crosses space. But delivered? An alien holds it up and asks, “Is this for Earth?”</desc>
+ <defs>
+  <pattern id="dots" patternUnits="userSpaceOnUse" width="7" height="7"><circle cx="3" cy="3" r="1.4" fill="#17233c" opacity=".24"/></pattern>
+  <path id="star" d="M0-15Q1-2 11 0Q1 1 0 15Q-1 1-11 0Q-1-2 0-15" fill="#ffcb47"/>
+  <g id="letter" stroke-linejoin="round" stroke="#15213a" stroke-width="4" fill="#fffef7">
+   <rect x="-50" y="-30" width="100" height="60" rx="3"/>
+   <path d="m-49 28 49-38 48 38M-49-28 0 11l49-39"/><circle r="9" cy="6" fill="#ff674d"/>
+  </g>
+  <clipPath id="panel"><rect x="3" y="3" width="342" height="370" rx="13"/></clipPath>
+ </defs>
+ <g stroke="#16213a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="#fffef6">
+  <g transform="translate(2)"><g clip-path="url(#panel)">
+   <rect width="350" height="376" fill="#ffca50"/>
+   <path d="M0 86 195 301 240 144 288 238 349 199V376H0Z" fill="url(#dots)" stroke="none"/>
+   <path d="M0 308h350v80H0Z" fill="#ec7249"/><path d="M0 326h350v60H0Z" fill="#15213a"/>
+   <path d="M39 314q8-93 73-95t64 95Z" fill="#365ced"/><path d="M84 270h20v42H84Z"/>
+   <g transform="rotate(-9 119 178)">
+    <path d="m98 111-12-41"/><circle cx="86" cy="67" r="10" fill="#ff6345"/>
+    <rect x="23" y="142" width="203" height="59" rx="15" fill="#ff754a"/>
+    <rect x="35" y="102" width="178" height="139" rx="37" fill="#c3d6e7"/>
+    <rect x="53" y="103" width="160" height="131" rx="36"/>
+    <rect x="65" y="126" width="136" height="86" rx="30" fill="#15213a"/>
+    <path d="M91 166q10-20 20 0m39 0q10-20 20 0m-51 16q10 19 24 0" fill="none" stroke="#88efdf" stroke-width="8"/>
+    <rect x="15" y="141" width="34" height="57" rx="13" fill="#ffbd37"/><path d="M28 155v24" stroke="#fff4c1"/>
+   </g>
+   <path d="M64 282q34-3 59-19l19-13q17-5 17 13l26 7q11 6 4 15l-23 24-87 7Z"/><path d="M111 255q-16 54 20 59M73 268q-21 25 0 50" fill="#315be7"/>
+   <path d="M136 310h165l40-116H213l-30 103h-47Z" fill="#8baefe"/><path d="M183 297h121"/><circle fill="#fffdf3" cx="261" cy="246" r="22"/><path d="m249 247 8 8 18-20" fill="none"/>
+   <path d="M225 158l13 17m7-34 7 31m33-25-14 27"/>
+   <path d="M166 21H301q23 0 23 25v29q0 23-24 23h-82l-28 22 6-22h-30q-22 0-22-24V45q0-24 22-24Z"/>
+  </g><rect x="3" y="3" width="342" height="370" rx="13" fill="none"/></g>
+  <g transform="translate(366)"><g clip-path="url(#panel)">
+   <path d="M0 0H350V380H0Z" fill="#172851"/>
+   <g stroke="none"><use xlink:href="#star" x="45" y="157"/><use xlink:href="#star" x="189" y="328"/><use xlink:href="#star" x="301" y="112"/><use xlink:href="#star" x="287" y="249"/>
+    <path stroke="#819bda" stroke-dasharray=".5 32" stroke-width="4" d="M7 121 341 310M10 201 333 339M11 233 334 130M15 160 292 94"/>
+   </g>
+   <circle cx="49" cy="349" r="88" fill="#406cfa"/>
+   <path d="m0 302 35-15 36 5 15 27-18 17 33 31-42 11-13-40-30 7-23-13Zm82-31 28 29 5-9" fill="#8be6c1" stroke="none"/>
+   <path d="M-15 278Q39 238 89 258" fill="none" stroke="#96c9ff"/>
+   <path d="M98 253Q-12 174 124 200T159 261Q87 223 214 176" stroke="#ffca4a" stroke-dasharray="9 13" fill="none"/>
+   <use xlink:href="#letter" transform="translate(234 166) rotate(-24)"/>
+   <path d="M27 24h294v59H27Z" fill="#fff2ca"/>
+  </g><rect x="3" y="3" width="342" height="370" rx="13" fill="none"/></g>
+  <g transform="translate(730)"><g clip-path="url(#panel)">
+   <path d="M0 0H348V380H0Z" fill="#adcfff"/>
+   <path d="M0 354Q156 120 350 254V380H0Z" fill="#ffe292"/>
+   <path d="M-5 336Q130 200 367 297V404H-5Z" fill="url(#dots)" stroke="none"/>
+   <g transform="translate(66 171) rotate(-23)"><circle r="31" fill="#ff7353"/><ellipse rx="56" ry="9" fill="#fffaf0" stroke-width="4"/></g>
+   <use xlink:href="#star" x="315" y="130" stroke-width="3"/>
+   <path d="m198 175-12-44m66 48 23-33"/><circle cx="186" cy="129" r="9" fill="#87e1b4"/><circle cx="277" cy="142" r="9" fill="#87e1b4"/>
+   <path d="M148 346Q87 341 79 290q-3-29 16-32 9-2 21 17l31 12q-52-124 58-136 98-9 89 86-5 38-12 52l15 69H141Z" fill="#82e3bf"/>
+   <path d="M140 263q-28-86 43-100M285 221l-5 31" fill="none" stroke="#bcf9dc" stroke-width="8"/>
+   <g transform="rotate(9 200 203)"><ellipse cx="172" cy="215" rx="25" ry="34"/><ellipse cx="225" cy="215" rx="25" ry="34"/>
+    <path d="M164 220v11m53-11v11" stroke-width="14"/><path d="M187 266q6-6 17-3" fill="none"/></g>
+   <use xlink:href="#letter" transform="translate(125 295) rotate(18) scale(1.24)"/>
+   <path d="M252 345q-42 8-61-6l-18-6q-8-5-3-13-13-9-1-16-4-12 13-11l38 10" fill="#82e3bf"/>
+   <path d="M0 326Q84 375 228 346L348 328V400H0Z" fill="#ffc94f"/>
+   <path d="M46 20h253q23 0 23 22v33q0 22-22 22h-59l-14 28-14-28H47Q24 97 24 75V42Q24 20 46 20Z"/>
+  </g><rect x="3" y="3" width="342" height="370" rx="13" fill="none"/></g>
+ </g>
+ <g font-family="Arial, Helvetica, sans-serif" font-weight="bold" text-anchor="middle" fill="#16213a">
+  <text x="236" y="75" font-size="44">Sent!</text>
+  <text x="540" y="65" font-size="32">But delivered?</text>
+  <text x="903" y="70" font-size="30">Is this for Earth?</text>
+ </g>
+</svg>

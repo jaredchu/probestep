@@ -37,8 +37,8 @@ results, and limits of the skill experiments.
   returned HTTP 200. The downloaded rows reproduced the reported counts.
   [Pages deployment](https://a75ca39b.probestep.pages.dev/)
 
-- **Published December 24, 2026.** The [homepage source](../website/index.html)
-  leads with the six ties. The [archive](../website/experiments/index.html#automatic-use)
+- **Published December 24, 2026.** That [homepage revision](https://github.com/jaredchu/probestep/blob/c86ea26/website/index.html)
+  led with the six ties. The [archive](../website/experiments/index.html#automatic-use)
   separates the automatic-use pilot from the same-case replays, explicit field
   observations and later retirement. This is a new presentation of existing
   evidence, not a new trial. All 11 public files matched
@@ -103,6 +103,12 @@ results, and limits of the skill experiments.
   Comparative benefit and field portability remain unverified.
 
 ## Website
+
+The illustrated site uses [one comic](../website/assets/delivery.svg) in the
+README and on the web. Keep the original JPEG address available for old links.
+The [article](../website/experiments/agent-notes/index.html) and archive have
+section links for navigation. Preserve those IDs, the historical anchors,
+retirement notice and measurements when revising the layout.
 
 The Cloudflare Pages project `probestep` uses `website/` as its static upload directory. The homepage, story, experiments and study pages each declare their canonical URL on `https://probestep.com`. A host-specific response header excludes the Pages fallback hostname from indexing. Keep the XML sitemap in sync when adding public pages. The notebook links to the historical releases and records the limits of each experiment alongside the results.
 
